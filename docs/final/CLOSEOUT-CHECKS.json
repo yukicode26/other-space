@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-12-03T00:00:07.585856+00:00",
+  "approved_product_files_checked": 216,
+  "approved_product_changes_during_finalisation": [],
+  "frozen_files_checked": 223,
+  "freeze_changes": [],
+  "closeout_home_regression": {
+    "passed": 427,
+    "failed": 0,
+    "finished": "2026-12-02T23:56:30.023Z",
+    "ignored_log_entries_excluded": 13
+  },
+  "shared_library_changes_from_HEAD": [],
+  "staged_files": [],
+  "candidate_symlinks": [],
+  "broken_new_document_links": [],
+  "candidate_snapshot": {
+    "site_checks_passed": 802,
+    "failed": 0,
+    "ignored_log_entries_excluded": 13,
+    "all_non_log_baseline_paths_required": true,
+    "method": "Git-eligible files copied without ignored logs; existing dependencies and frozen dist reused locally. Not npm ci or remote/Linux CI."
+  },
+  "whitespace_check_exit": 0
+}

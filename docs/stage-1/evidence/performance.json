@@ -1,0 +1,275 @@
+{
+  "started": "2026-12-02T11:18:42.471Z",
+  "method": "Three cold Chromium loads of the actual dist build on a loopback static server with gzip for text assets. 375x900 CSS pixels, DPR 1, CPU 4x slowdown, network 1.6 Mbps download / 750 Kbps upload / 150ms latency. Mac host, emulated conditions; not a physical-device or field INP measurement.",
+  "runs": [
+    {
+      "run": 1,
+      "lcpMs": 1308,
+      "cls": 0,
+      "navigationTransferBytes": 737,
+      "totalResourceTransferBytes": 398971,
+      "resources": [
+        {
+          "url": "/assets/index-DdSkRTKD.js",
+          "transfer": 72059,
+          "encoded": 71759,
+          "type": "script"
+        },
+        {
+          "url": "/assets/index-DuWoLnow.css",
+          "transfer": 8387,
+          "encoded": 8087,
+          "type": "link"
+        },
+        {
+          "url": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transfer": 55609,
+          "encoded": 55309,
+          "type": "img"
+        },
+        {
+          "url": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transfer": 262179,
+          "encoded": 261879,
+          "type": "img"
+        }
+      ],
+      "selectedImage": "http://127.0.0.1:4174/assets/telephone-640-CZ5ovk0G.jpg",
+      "observedInteractionDurationsMs": [
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        104,
+        96,
+        96,
+        96,
+        96,
+        96,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "animationTrace": {
+        "events": 2903,
+        "sampledRendererTasks": 157,
+        "rendererThreads": 1,
+        "longTasks": 0
+      }
+    },
+    {
+      "run": 2,
+      "lcpMs": 1272,
+      "cls": 0,
+      "navigationTransferBytes": 737,
+      "totalResourceTransferBytes": 398971,
+      "resources": [
+        {
+          "url": "/assets/index-DuWoLnow.css",
+          "transfer": 8387,
+          "encoded": 8087,
+          "type": "link"
+        },
+        {
+          "url": "/assets/index-DdSkRTKD.js",
+          "transfer": 72059,
+          "encoded": 71759,
+          "type": "script"
+        },
+        {
+          "url": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transfer": 55609,
+          "encoded": 55309,
+          "type": "img"
+        },
+        {
+          "url": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transfer": 262179,
+          "encoded": 261879,
+          "type": "img"
+        }
+      ],
+      "selectedImage": "http://127.0.0.1:4174/assets/telephone-640-CZ5ovk0G.jpg",
+      "observedInteractionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "animationTrace": {
+        "events": 2910,
+        "sampledRendererTasks": 154,
+        "rendererThreads": 1,
+        "longTasks": 0
+      }
+    },
+    {
+      "run": 3,
+      "lcpMs": 1296,
+      "cls": 0,
+      "navigationTransferBytes": 737,
+      "totalResourceTransferBytes": 398971,
+      "resources": [
+        {
+          "url": "/assets/index-DdSkRTKD.js",
+          "transfer": 72059,
+          "encoded": 71759,
+          "type": "script"
+        },
+        {
+          "url": "/assets/index-DuWoLnow.css",
+          "transfer": 8387,
+          "encoded": 8087,
+          "type": "link"
+        },
+        {
+          "url": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transfer": 55609,
+          "encoded": 55309,
+          "type": "img"
+        },
+        {
+          "url": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transfer": 262179,
+          "encoded": 261879,
+          "type": "img"
+        }
+      ],
+      "selectedImage": "http://127.0.0.1:4174/assets/telephone-640-CZ5ovk0G.jpg",
+      "observedInteractionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "animationTrace": {
+        "events": 2946,
+        "sampledRendererTasks": 164,
+        "rendererThreads": 1,
+        "longTasks": 0
+      }
+    }
+  ],
+  "medianLcpMs": 1296,
+  "maximumCls": 0,
+  "targets": {
+    "lcpAtMost2500ms": true,
+    "clsAtMostPoint1": true,
+    "initialResourcesAtMost1MiB": true
+  },
+  "finished": "2026-12-02T11:19:04.531Z"
+}

@@ -33,3 +33,11 @@ storybook-static
 *.sw?
 
 *storybook.log
+
+# Local browser diagnostics; keep compact reports and review captures in Git.
+/docs/stage-1/evidence/animation-trace.json
+/docs/stage-3/evidence/trace-*.json
+/docs/stage-5/floating-controls/evidence/performance/trace-*.json
+/docs/stage-5/weather-layout-alternatives/evidence/mobile-debug*
+# Closeout regression duplicates are local diagnostics; retain the compact report.
+/docs/final/evidence/home-regression/*.png

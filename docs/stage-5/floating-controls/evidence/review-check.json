@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "images": 8,
+  "allImagesLoaded": true,
+  "reviewAxeViolations": [],
+  "pointerEast": "100",
+  "pointerWest": "-100",
+  "pointerMotion": {
+    "samples": 279,
+    "clippedFrames": 0,
+    "maxXStepPx": 2.61517333984375,
+    "note": "Real pointer drag with rAF observation, lab only; not a device-FPS or field-INP measurement."
+  }
+}

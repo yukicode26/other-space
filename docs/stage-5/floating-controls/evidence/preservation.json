@@ -1,0 +1,41 @@
+{
+  "recorded": "2026-12-02T23:05:27.508119+00:00",
+  "protected_files": 221,
+  "changed_existing_files": [
+    "src/website/weather/WeatherArtwork.tsx",
+    "src/website/weather/WeatherArtwork.stories.tsx",
+    "explorations/borrowed-weather-layouts/Review.tsx",
+    "explorations/borrowed-weather-layouts/README.md",
+    "scripts/verify-home-preservation.mjs",
+    "scripts/verify-stage4.mjs",
+    "scripts/measure-stage4.mjs",
+    ".github/workflows/ci.yml"
+  ],
+  "flags": {
+    "all_original_seven_concepts_unchanged": true,
+    "artwork_assets_and_provenance_unchanged": true,
+    "telephone_and_three_responses_unchanged": true,
+    "shared_components_and_exports_unchanged": true,
+    "other_pages_routing_homepage_palette_unchanged": true,
+    "package_files_unchanged": true
+  },
+  "mobile_before_after_identical": 18,
+  "mobile_comparisons": 18,
+  "sha256": {
+    "src/website/weather/WeatherArtwork.tsx": "e531e7ff6cbb890b3a5b22f67aa13ff4c7127edc113e2c7450598f80895181fa",
+    "src/website/weather/WeatherArtwork.stories.tsx": "4db911b40cc9b268b5ca324a1c421227401b8ebcf8ec20466d929a8394ce8f60",
+    "explorations/borrowed-weather-layouts/Review.tsx": "2806f3209ad4f3fe2a547617e386c24767f20fce5ec26ad054b93c43cd73f39d",
+    "explorations/borrowed-weather-layouts/README.md": "c182cfb5a77e94275449bd5ee2df705509160751ca95db1dcd06a296b199f9e8",
+    "scripts/verify-home-preservation.mjs": "2b2ed7f281a261165ef39a066ce7639fe708317c8f964921852fa2c4a387e517",
+    "scripts/verify-stage4.mjs": "0adf862f4bccb657a270ee9ed6bc09a0976141003fbfdfd01f72e7d2ca79a605",
+    "scripts/measure-stage4.mjs": "e0ec87c3b9ba1fa8d29b97eb21d44ef76d4c963f3c3be47eee744118c79a6979",
+    ".github/workflows/ci.yml": "d799ad4caabeaaa75c73e3ae158fdc4e598f2de4ac8d0d6c40dd7f06a5b21d63",
+    "src/website/weather/floating-weather.css": "24154b7da935ce86b947bbfb5c02cf5e810e11c2bbc5d443fca035fdf2f7c253",
+    "src/website/weather/useResponsiveCloudMotion.ts": "331cc8262a41e62a148912ec7cd23419e62783e201cfdd3cb131d2d3ee7d5e5f",
+    "scripts/verify-floating-controls.mjs": "0c9853fc3e36501e7e797f22ba2b19d49ea97e4e00b731aeb294a8f4af0c823e",
+    "explorations/borrowed-weather-layouts/LegacyWeatherArtwork.tsx": "d1743b45f8eb867d436337c27c4a6a69acdcaee6d631d0098047b88160ab2bcc"
+  },
+  "approval": "B design approved; final production human acceptance pending",
+  "commit_push_deploy": "None",
+  "review_links_and_pointer_verified": true
+}

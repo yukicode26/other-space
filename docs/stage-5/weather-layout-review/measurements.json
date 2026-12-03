@@ -1,0 +1,746 @@
+{
+  "started": "2026-12-02T20:23:57.736Z",
+  "method": "Current built production, Chromium. Proposed CSS is injected only into the browser. No production file edited. Wind slider centred in viewport using scrollIntoView, as a user brings the control into view. Best possible simultaneous visibility is additionally checked from combined artwork/control bounds.",
+  "proposal": "/* REVIEW ONLY: injected into the browser; not production CSS. */\n@media(min-width:641px){\n .other-space .weather-stage {max-width:calc((100svh - 240px) * 1.5);margin-inline:auto;container-type:inline-size;}\n .other-space .weather-stage .weather-note {font-size:clamp(15px,2.2cqw,32px);}\n}",
+  "beforeHashes": {
+    "src/website/pages.css": "8f216abe18a6ef35d68e60bcffd50179940d58d645b05debe24cfdb6bdc3dd15",
+    "src/website/weather/WeatherArtwork.tsx": "85a0e5a0a739549fa1b5a721cad1d9ade3dc79d65e17cccfda21256135ee1552",
+    "src/website/weather/weather.ts": "acbc690912f9a846bd9ed1604b218cb214b7329868ad17800d8a764071e9e743",
+    "src/website/HomePage.tsx": "19a9234fee7729b06ba1e55e99e39496e3ea7ec2c37784a44f9729406939adb5",
+    "package.json": "3b36c9dfc9ce9119d77f97a79a9668d4c74340e1c41655140e8ac3da37605f15",
+    "package-lock.json": "66787dc39904c7ac4d6442bf4554859176793294761f41c5fbc6d6db2d8298d6"
+  },
+  "cases": [
+    {
+      "width": 1280,
+      "height": 600,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -637.609375,
+            "bottom": 215.71875,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 853.328125
+          },
+          "controls": {
+            "top": 215.71875,
+            "bottom": 388.71875,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 173
+          },
+          "slider": {
+            "top": 277.71875,
+            "bottom": 321.71875,
+            "left": 686.078125,
+            "right": 1216,
+            "width": 529.921875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 25.27969531064032,
+          "combinedHeight": 1026.328125,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": false,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1280x600.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -143.609375,
+            "bottom": 216.390625,
+            "left": 370,
+            "right": 910,
+            "width": 540,
+            "height": 360
+          },
+          "controls": {
+            "top": 216.390625,
+            "bottom": 389.390625,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 173
+          },
+          "slider": {
+            "top": 278.390625,
+            "bottom": 322.390625,
+            "left": 686.078125,
+            "right": 1216,
+            "width": 529.921875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 60.10850694444444,
+          "combinedHeight": 533,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1280x600.png"
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -537.609375,
+            "bottom": 315.71875,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 853.328125
+          },
+          "controls": {
+            "top": 315.71875,
+            "bottom": 488.71875,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 173
+          },
+          "slider": {
+            "top": 377.71875,
+            "bottom": 421.71875,
+            "left": 686.078125,
+            "right": 1216,
+            "width": 529.921875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 36.998516836650616,
+          "combinedHeight": 1026.328125,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": false,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1280x800.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -243.609375,
+            "bottom": 316.390625,
+            "left": 220,
+            "right": 1060,
+            "width": 840,
+            "height": 560
+          },
+          "controls": {
+            "top": 316.390625,
+            "bottom": 489.390625,
+            "left": 0,
+            "right": 1280,
+            "width": 1280,
+            "height": 173
+          },
+          "slider": {
+            "top": 378.390625,
+            "bottom": 422.390625,
+            "left": 686.078125,
+            "right": 1216,
+            "width": 529.921875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 56.49832589285714,
+          "combinedHeight": 733,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1280x800.png"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 768,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -659.640625,
+            "bottom": 300.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 960
+          },
+          "controls": {
+            "top": 300.359375,
+            "bottom": 473.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 173
+          },
+          "slider": {
+            "top": 362.359375,
+            "bottom": 406.359375,
+            "left": 771.828125,
+            "right": 1368,
+            "width": 596.171875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 31.287434895833332,
+          "combinedHeight": 1133,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": false,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1440x768.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -227.640625,
+            "bottom": 300.359375,
+            "left": 324,
+            "right": 1116,
+            "width": 792,
+            "height": 528
+          },
+          "controls": {
+            "top": 300.359375,
+            "bottom": 473.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 173
+          },
+          "slider": {
+            "top": 362.359375,
+            "bottom": 406.359375,
+            "left": 771.828125,
+            "right": 1368,
+            "width": 596.171875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 56.886245265151516,
+          "combinedHeight": 701,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1440x768.png"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -593.640625,
+            "bottom": 366.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 960
+          },
+          "controls": {
+            "top": 366.359375,
+            "bottom": 539.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 173
+          },
+          "slider": {
+            "top": 428.359375,
+            "bottom": 472.359375,
+            "left": 771.828125,
+            "right": 1368,
+            "width": 596.171875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 38.162434895833336,
+          "combinedHeight": 1133,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": false,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1440x900.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -293.640625,
+            "bottom": 366.359375,
+            "left": 225,
+            "right": 1215,
+            "width": 990,
+            "height": 660
+          },
+          "controls": {
+            "top": 366.359375,
+            "bottom": 539.359375,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 173
+          },
+          "slider": {
+            "top": 428.359375,
+            "bottom": 472.359375,
+            "left": 771.828125,
+            "right": 1368,
+            "width": 596.171875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 55.50899621212121,
+          "combinedHeight": 833,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1440x900.png"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -823.890625,
+            "bottom": 456.109375,
+            "left": 0,
+            "right": 1920,
+            "width": 1920,
+            "height": 1280
+          },
+          "controls": {
+            "top": 456.109375,
+            "bottom": 629.109375,
+            "left": 0,
+            "right": 1920,
+            "width": 1920,
+            "height": 173
+          },
+          "slider": {
+            "top": 518.109375,
+            "bottom": 562.109375,
+            "left": 1029.109375,
+            "right": 1824,
+            "width": 794.890625,
+            "height": 44
+          },
+          "visibleArtworkPercent": 35.633544921875,
+          "combinedHeight": 1453,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": false,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1920x1080.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -383.890625,
+            "bottom": 456.109375,
+            "left": 330,
+            "right": 1590,
+            "width": 1260,
+            "height": 840
+          },
+          "controls": {
+            "top": 456.109375,
+            "bottom": 629.109375,
+            "left": 0,
+            "right": 1920,
+            "width": 1920,
+            "height": 173
+          },
+          "slider": {
+            "top": 518.109375,
+            "bottom": 562.109375,
+            "left": 1029.109375,
+            "right": 1824,
+            "width": 794.890625,
+            "height": 44
+          },
+          "visibleArtworkPercent": 54.29873511904761,
+          "combinedHeight": 1013,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1920x1080.png"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -383.140625,
+            "bottom": 299.515625,
+            "left": 0,
+            "right": 1024,
+            "width": 1024,
+            "height": 682.65625
+          },
+          "controls": {
+            "top": 299.515625,
+            "bottom": 472.515625,
+            "left": 0,
+            "right": 1024,
+            "width": 1024,
+            "height": 173
+          },
+          "slider": {
+            "top": 361.515625,
+            "bottom": 405.515625,
+            "left": 548.859375,
+            "right": 972.8125,
+            "width": 423.953125,
+            "height": 44
+          },
+          "visibleArtworkPercent": 43.87502861066606,
+          "combinedHeight": 855.65625,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-1024x768.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -228.140625,
+            "bottom": 299.859375,
+            "left": 116,
+            "right": 908,
+            "width": 792,
+            "height": 528
+          },
+          "controls": {
+            "top": 299.859375,
+            "bottom": 472.859375,
+            "left": 0,
+            "right": 1024,
+            "width": 1024,
+            "height": 173
+          },
+          "slider": {
+            "top": 361.859375,
+            "bottom": 405.859375,
+            "left": 548.859375,
+            "right": 972.8125,
+            "width": 423.953125,
+            "height": 44
+          },
+          "visibleArtworkPercent": 56.79154829545454,
+          "combinedHeight": 701,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-1024x768.png"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 600,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -295.703125,
+            "bottom": 216.296875,
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "height": 512
+          },
+          "controls": {
+            "top": 216.296875,
+            "bottom": 389.296875,
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "height": 173
+          },
+          "slider": {
+            "top": 278.296875,
+            "bottom": 322.296875,
+            "left": 411.640625,
+            "right": 729.609375,
+            "width": 317.96875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 42.2454833984375,
+          "combinedHeight": 685,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-768x600.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -143.703125,
+            "bottom": 216.296875,
+            "left": 114,
+            "right": 654,
+            "width": 540,
+            "height": 360
+          },
+          "controls": {
+            "top": 216.296875,
+            "bottom": 389.296875,
+            "left": 0,
+            "right": 768,
+            "width": 768,
+            "height": 173
+          },
+          "slider": {
+            "top": 278.296875,
+            "bottom": 322.296875,
+            "left": 411.640625,
+            "right": 729.609375,
+            "width": 317.96875,
+            "height": 44
+          },
+          "visibleArtworkPercent": 60.08246527777777,
+          "combinedHeight": 533,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-768x600.png"
+        }
+      ]
+    },
+    {
+      "width": 641,
+      "height": 600,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": -217.265625,
+            "bottom": 210.0625,
+            "left": 0,
+            "right": 641,
+            "width": 641,
+            "height": 427.328125
+          },
+          "controls": {
+            "top": 210.0625,
+            "bottom": 394.203125,
+            "left": 0,
+            "right": 641,
+            "width": 641,
+            "height": 184.140625
+          },
+          "slider": {
+            "top": 277.625,
+            "bottom": 321.625,
+            "left": 343.5625,
+            "right": 608.953125,
+            "width": 265.390625,
+            "height": 44
+          },
+          "visibleArtworkPercent": 49.157190390873524,
+          "combinedHeight": 611.46875,
+          "canFitTogether": false,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": false
+          },
+          "screenshot": "current-641x600.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": -149.265625,
+            "bottom": 210.734375,
+            "left": 50.5,
+            "right": 590.5,
+            "width": 540,
+            "height": 360
+          },
+          "controls": {
+            "top": 210.734375,
+            "bottom": 394.875,
+            "left": 0,
+            "right": 641,
+            "width": 641,
+            "height": 184.140625
+          },
+          "slider": {
+            "top": 278.296875,
+            "bottom": 322.296875,
+            "left": 343.5625,
+            "right": 608.953125,
+            "width": 265.390625,
+            "height": 44
+          },
+          "visibleArtworkPercent": 58.537326388888886,
+          "combinedHeight": 544.140625,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-641x600.png"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "variants": [
+        {
+          "variant": "current",
+          "stage": {
+            "top": 13.984375,
+            "bottom": 263.984375,
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 250
+          },
+          "controls": {
+            "top": 263.984375,
+            "bottom": 528.78125,
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 264.796875
+          },
+          "slider": {
+            "top": 427.78125,
+            "bottom": 471.78125,
+            "left": 22.5,
+            "right": 352.5,
+            "width": 330,
+            "height": 44
+          },
+          "visibleArtworkPercent": 100,
+          "combinedHeight": 514.796875,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "current-375x900.png"
+        },
+        {
+          "variant": "proposal",
+          "stage": {
+            "top": 13.984375,
+            "bottom": 263.984375,
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 250
+          },
+          "controls": {
+            "top": 263.984375,
+            "bottom": 528.78125,
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 264.796875
+          },
+          "slider": {
+            "top": 427.78125,
+            "bottom": 471.78125,
+            "left": 22.5,
+            "right": 352.5,
+            "width": 330,
+            "height": 44
+          },
+          "visibleArtworkPercent": 100,
+          "combinedHeight": 514.796875,
+          "canFitTogether": true,
+          "overflow": false,
+          "windValue": "100",
+          "framed": {
+            "artworkFullyVisible": true,
+            "controlsFullyVisible": true
+          },
+          "screenshot": "proposal-375x900.png"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "afterHashes": {
+    "src/website/pages.css": "8f216abe18a6ef35d68e60bcffd50179940d58d645b05debe24cfdb6bdc3dd15",
+    "src/website/weather/WeatherArtwork.tsx": "85a0e5a0a739549fa1b5a721cad1d9ade3dc79d65e17cccfda21256135ee1552",
+    "src/website/weather/weather.ts": "acbc690912f9a846bd9ed1604b218cb214b7329868ad17800d8a764071e9e743",
+    "src/website/HomePage.tsx": "19a9234fee7729b06ba1e55e99e39496e3ea7ec2c37784a44f9729406939adb5",
+    "package.json": "3b36c9dfc9ce9119d77f97a79a9668d4c74340e1c41655140e8ac3da37605f15",
+    "package-lock.json": "66787dc39904c7ac4d6442bf4554859176793294761f41c5fbc6d6db2d8298d6"
+  },
+  "productionFilesUnchanged": true,
+  "finished": "2026-12-02T20:24:16.371Z"
+}

@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-12-02T11:25:30.869194+00:00",
+  "existing_files": 191,
+  "unchanged_existing_files": 186,
+  "authorised_changes": [
+    ".storybook/manifest-imports.ts",
+    "docs/PROGRESS.md",
+    "docs/ROADMAP.md",
+    "index.html",
+    "src/main.tsx"
+  ],
+  "all_exploration_files_unchanged": true,
+  "shared_components_and_apis_unchanged": true,
+  "package_and_lock_files_unchanged": true,
+  "ci_and_original_showcase_unchanged": true,
+  "original_handoff_archived_byte_identical": true
+}

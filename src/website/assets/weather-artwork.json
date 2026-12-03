@@ -1,0 +1,55 @@
+{
+  "title": "Borrowed Weather",
+  "generation_tool": "Built-in imagegen",
+  "created_utc": "2026-12-02T13:56:42.032Z",
+  "fictional_artist": "June Vale",
+  "attribution_note": "Fictional narrative role; not real authorship.",
+  "prompts": {
+    "weather": "Original surreal contemporary sculpture photographed in a vividly coloured independent art gallery studio, landscape 3:2 composition. An enormous butter-yellow metal watering can with a long elegant spout occupies the LEFT lower half, its round body at x28% y65%, handle left, spout rising rightwards to x57% y40%. A tiny empty cobalt-blue ceramic bowl sits on the floor at x75% y87%. Nothing else in upper right two thirds: clear dusty lavender seamless wall, pale peach floor with theatrical hard shadow, soft directional light upper left. Tactile powder-coated surfaces with subtle imperfections, witty strange scale, sculptural and believable, refined art direction, not a product advertisement, no gradients as graphic effects. NO cloud, NO water, NO people, NO lettering, NO logo, NO watermark. The empty air between can and bowl is central to the artwork, a story about trying to keep the weather. Original composition for OTHER SPACE Borrowed Weather.",
+    "cloud": "A single original sculptural cumulus cloud, isolated cutout with TRANSPARENT background, no floor or scene. Horizontally broad irregular cauliflower silhouette, creamy white matte ceramic and soft cotton hybrid material, delightfully tactile lumpy contours, small pale lavender shadow under the lobes, lit from upper left like a refined surreal art-gallery sculpture. An asymmetric curving cloud, not an icon and not simple geometric spheres. One cloud only, no lettering, no logo, no watermark. Leave minimal transparent padding around the entire complete cloud. Original layer for OTHER SPACE Borrowed Weather, a cloud released from a giant watering can."
+  },
+  "rights": "Original AI-assisted generation without third-party visual input. No invented CC licence or exclusive copyright claim. Build-time images only; no runtime AI integration.",
+  "masters": [
+    "weather-master.png",
+    "cloud-master.png"
+  ],
+  "derivative_recipe": "sips JPEG quality 86 at 640/960/1536px; transparent cloud downsampled to 400/800px PNG, selected by srcset and sizes. No composition edits.",
+  "approval": "Stage 3 expansion authorised; final human Stage 5 review pending",
+  "files": [
+    {
+      "file": "cloud-400.png",
+      "bytes": 101584,
+      "sha256": "c088465ac418402763fce3f0389d28331e75984b4ab8873b88dccad61f9633d3"
+    },
+    {
+      "file": "cloud-800.png",
+      "bytes": 375975,
+      "sha256": "a433c40b69ba743492c553655b161aa3901cf51277b2291dfbbe4689b8d7a42f"
+    },
+    {
+      "file": "cloud-master.png",
+      "bytes": 1710061,
+      "sha256": "73f85c502eab1e43b84822ba395e88d81e2be0a6ac7d2105e995fd1886ad2cf2"
+    },
+    {
+      "file": "weather-1536.jpg",
+      "bytes": 290682,
+      "sha256": "4eae35a02ea158f80b32f5710eb6557eac86bfdece6baaad3d2468445a5c3318"
+    },
+    {
+      "file": "weather-640.jpg",
+      "bytes": 40184,
+      "sha256": "c1846633de0a661b75d8a2ce20ff7fa2cef2281bbe1763932bb91a99937a7fcf"
+    },
+    {
+      "file": "weather-960.jpg",
+      "bytes": 98048,
+      "sha256": "402c1f4cf7d72e45b48866e3db1e07fd333ce8c8c63b1717c99113778891f5d9"
+    },
+    {
+      "file": "weather-master.png",
+      "bytes": 2105285,
+      "sha256": "a5e370eede5452a8ce0fc07a5b76026a09d968fa1e4a63194f74fe4aa842def7"
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "started": "2026-12-02T22:30:15.210Z",
+  "method": "Actual dist build, local static server with gzip text assets and SPA fallback. Three cold Chromium loads each for home, Borrowed Weather and both-artwork gallery. 375x900, DPR1, CPU4x, 1.6Mbps down / 750Kbps up / 150ms RTT. Images below fold decode only when visited. Not field INP, physical device or Lighthouse score.",
+  "runs": [
+    {
+      "path": "/",
+      "run": 1,
+      "lcpMs": 1856,
+      "cls": 0,
+      "initialTransferBytes": 416640,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transferBytes": 262179
+        }
+      ],
+      "interactionDurationsMs": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 163,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 47.05
+      }
+    },
+    {
+      "path": "/",
+      "run": 2,
+      "lcpMs": 1812,
+      "cls": 0,
+      "initialTransferBytes": 416640,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transferBytes": 262179
+        }
+      ],
+      "interactionDurationsMs": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 151,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 38.006
+      }
+    },
+    {
+      "path": "/",
+      "run": 3,
+      "lcpMs": 1768,
+      "cls": 0,
+      "initialTransferBytes": 416640,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/telephone-1536-r32dbqk6.jpg",
+          "transferBytes": 262179
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 169,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 33.113
+      }
+    },
+    {
+      "path": "/exhibitions/borrowed-weather",
+      "run": 1,
+      "lcpMs": 1484,
+      "cls": 0,
+      "initialTransferBytes": 247676,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ExhibitionPage-Chb6hl4S.js",
+          "transferBytes": 1732
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/NotFoundPage-DlTfiiG1.js",
+          "transferBytes": 784
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 164,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 32.233
+      }
+    },
+    {
+      "path": "/exhibitions/borrowed-weather",
+      "run": 2,
+      "lcpMs": 1496,
+      "cls": 0,
+      "initialTransferBytes": 247676,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ExhibitionPage-Chb6hl4S.js",
+          "transferBytes": 1732
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/NotFoundPage-DlTfiiG1.js",
+          "transferBytes": 784
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 160,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 36.731
+      }
+    },
+    {
+      "path": "/exhibitions/borrowed-weather",
+      "run": 3,
+      "lcpMs": 1472,
+      "cls": 0,
+      "initialTransferBytes": 247676,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ExhibitionPage-Chb6hl4S.js",
+          "transferBytes": 1732
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/NotFoundPage-DlTfiiG1.js",
+          "transferBytes": 784
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 169,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 35.155
+      }
+    },
+    {
+      "path": "/artworks",
+      "run": 1,
+      "lcpMs": 1380,
+      "cls": 0,
+      "initialTransferBytes": 301811,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ArtworksPage-CxUp2jaq.js",
+          "transferBytes": 1042
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 174,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 34.069
+      }
+    },
+    {
+      "path": "/artworks",
+      "run": 2,
+      "lcpMs": 1404,
+      "cls": 0,
+      "initialTransferBytes": 301811,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ArtworksPage-CxUp2jaq.js",
+          "transferBytes": 1042
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 175,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 33.877
+      }
+    },
+    {
+      "path": "/artworks",
+      "run": 3,
+      "lcpMs": 1380,
+      "cls": 0,
+      "initialTransferBytes": 301811,
+      "resources": [
+        {
+          "path": "/assets/index-D9LXFC85.js",
+          "transferBytes": 87308
+        },
+        {
+          "path": "/assets/index-CjmQuBYo.css",
+          "transferBytes": 10802
+        },
+        {
+          "path": "/assets/ArtworksPage-CxUp2jaq.js",
+          "transferBytes": 1042
+        },
+        {
+          "path": "/assets/WeatherArtwork-DmByyPId.js",
+          "transferBytes": 2061
+        },
+        {
+          "path": "/assets/weather-960-BtuzLsW0.js",
+          "transferBytes": 376
+        },
+        {
+          "path": "/assets/WeatherArtwork-C6RRJdo8.css",
+          "transferBytes": 1109
+        },
+        {
+          "path": "/assets/cloud-400-6eXuTw9p.js",
+          "transferBytes": 394
+        },
+        {
+          "path": "/assets/telephone-640-CZ5ovk0G.jpg",
+          "transferBytes": 55609
+        },
+        {
+          "path": "/assets/cloud-400-CkN16ImM.png",
+          "transferBytes": 101884
+        },
+        {
+          "path": "/assets/weather-640-DkRT47GX.jpg",
+          "transferBytes": 40484
+        }
+      ],
+      "interactionDurationsMs": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "animationTrace": {
+        "sampledRendererTasks": 170,
+        "longTasksOver50ms": 0,
+        "maxRendererTaskMs": 35.958
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "path": "/",
+      "medianLcpMs": 1812,
+      "maxCLS": 0,
+      "medianInitialTransferBytes": 416640,
+      "maxAnimationTaskMs": 47.05,
+      "animationLongTasks": 0
+    },
+    {
+      "path": "/exhibitions/borrowed-weather",
+      "medianLcpMs": 1484,
+      "maxCLS": 0,
+      "medianInitialTransferBytes": 247676,
+      "maxAnimationTaskMs": 36.731,
+      "animationLongTasks": 0
+    },
+    {
+      "path": "/artworks",
+      "medianLcpMs": 1380,
+      "maxCLS": 0,
+      "medianInitialTransferBytes": 301811,
+      "maxAnimationTaskMs": 35.958,
+      "animationLongTasks": 0
+    }
+  ],
+  "finished": "2026-12-02T22:31:09.830Z"
+}

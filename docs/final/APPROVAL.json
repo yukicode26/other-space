@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-12-02T23:31:13.530092+00:00",
+  "project": "OTHER SPACE",
+  "status": "final_human_approved",
+  "human_statement": "I approve the final visual design, functionality and interactions of OTHER SPACE.\n\nAll human acceptance criteria have been satisfied.",
+  "all_human_acceptance_criteria": "satisfied by explicit user statement",
+  "final_creative_direction": "D — BEAUTIFULLY STRANGE",
+  "approved_borrowed_weather_layout": "B — Floating Controls",
+  "design_freeze": "effective",
+  "source_fingerprint_sha256": "040dcc6daf8723f62b3648f121f6f93daf81a3dca9e3dc4ab7c09f937f37a7f3",
+  "freeze_manifest": "FREEZE-MANIFEST.json",
+  "workspace_commit_status": "Uncommitted workspace; user will commit/push. HEAD is not a gallery release.",
+  "remaining_findings": "Technical gaps and development dependency findings remain recorded; human design approval is not remediation or a claim that unexecuted tests passed.",
+  "not_authorised": [
+    "commit",
+    "push",
+    "deploy",
+    "change approved design/artwork/functionality/dependencies",
+    "modify my-design-system or other completed projects"
+  ],
+  "finalised_utc": "2026-12-03T00:00:07.585856+00:00"
+}

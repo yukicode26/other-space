@@ -1,0 +1,24 @@
+/* Approved B. Mobile keeps the original composition and controls unchanged. */
+@media (min-width:641px) {
+  .other-space .weather-floating .weather-interaction { position:relative; max-width:calc((100svh - 48px)*2.1); margin-inline:auto; padding-bottom:40px; container-type:inline-size; }
+  .other-space .weather-floating .weather-stage { width:100%; aspect-ratio:auto; max-height:calc(100svh - 48px); height:min(calc(100svh - 48px),66.666667cqw); }
+  .other-space .weather-floating .weather-stage > img:first-child { object-position:50% 100%; }
+  /* The panoramic desktop scene needs a narrower flight corridor in clear air. */
+  .other-space .weather-floating .weather-cloud { left:68%; top:28%; transform:translate(calc(var(--cloud-x) * 1.333333),calc(var(--cloud-y) * 5.2)); }
+  .other-space .weather-floating .weather-note { font-size:clamp(16px,2.2vw,28px); bottom:24%; }
+  .other-space .weather-floating .weather-controls { position:absolute; z-index:2; left:24px; bottom:4px; width:min(720px,calc(100% - 48px)); padding:8px 16px; display:grid; grid-template-columns:1.3fr 1fr; gap:20px; background:#fff7b4; border:1px solid #392247; border-left-width:5px; box-shadow:4px 4px 0 #392247; border-radius:0 20px 0 0; }
+  .other-space .weather-floating .weather-controls > div { display:flex; align-items:center; gap:14px; }
+  .other-space .weather-floating .weather-release { min-width:124px; padding:10px 16px; flex:none; background:#392247; color:#fff7b4; border:1px solid #392247; border-radius:40px; }
+  .other-space .weather-floating .weather-release:hover { background:#50325e; }
+  .other-space .weather-floating .weather-status { margin:0; font-size:12px; line-height:1.35; max-width:180px; }
+  .other-space .weather-floating .wind-control { display:grid; grid-template-columns:1fr auto; gap:0 10px; font-size:11px; line-height:1.2; }
+  .other-space .weather-floating .wind-control input { grid-column:1/-1; grid-row:2; height:44px; min-width:0; }
+  .other-space .weather-floating .wind-control output { grid-column:2; grid-row:1; min-height:0; font-size:10px; }
+  .other-space .weather-floating .wind-control input:focus-visible { outline:2px solid #392247; outline-offset:0; }
+  .other-space .weather-floating .weather-instructions { padding-top:20px; background:#d3b9d1; }
+}
+@media (min-width:641px) and (max-width:1100px) {
+  .other-space .weather-floating .weather-stage { max-height:calc(100svh - 112px); height:min(calc(100svh - 112px),66.666667cqw); }
+  .other-space .weather-floating .weather-interaction { padding-bottom:0; max-width:calc((100svh - 112px)*2.1); }
+  .other-space .weather-floating .weather-controls { position:relative; left:auto; bottom:auto; margin:0 16px 12px; width:calc(100% - 32px); }
+}

@@ -1,0 +1,24 @@
+{
+  "recorded": "2026-12-02T21:45:32.591990+00:00",
+  "protected_files": 207,
+  "changed_files": [],
+  "human_review": "Round2. A not selected due loss of impact; original dramatic scale preferred. B/C exploration authorised only. Nine of ten criteria remain approved.",
+  "approval": "Pending human choice; no production implementation or freeze",
+  "new_sources": {
+    "explorations/borrowed-weather-layouts/review.css": "1f087e564b1f60344bf1edb2d7910b87d3559b74d08e41b237a5d5cfa3c65128",
+    "explorations/borrowed-weather-layouts/main.tsx": "fdb6d3414b59c6f3d65c96060c22768c0d60d2f3d0269e964382603f3c806118",
+    "explorations/borrowed-weather-layouts/index.html": "b2126771fbbb67ffd0323deb0ecd5d0128bb66babf7db37d4888738986679097",
+    "explorations/borrowed-weather-layouts/Review.tsx": "7b57b68a3b8349c409a3d20b2e227917a81439f4f3fce4c4000308c1d5d69f15",
+    "explorations/borrowed-weather-layouts/README.md": "c23a704f1963a3d449002d77ab92920bdde48e6a6ac67445f99ae854673f8a43",
+    "explorations/borrowed-weather-layouts/vite.config.ts": "692e5f864c2562511ca14af1584d7ddb86fd1b60c7b6630ca4da90726db55fb8",
+    "explorations/borrowed-weather-layouts/base.css": "19fe9a522b5e539354c1bb026da9b07a999db5319b35cc6a379c12932fc0c3b7"
+  },
+  "packages_added": [],
+  "commit_push_deploy": "None",
+  "comparison_check": {
+    "screenshots": 36,
+    "all_loaded": true,
+    "axe_violations": 0,
+    "all_preview_urls_200": true
+  }
+}

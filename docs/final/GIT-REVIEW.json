@@ -1,0 +1,79 @@
+{
+  "recorded_utc": "2026-12-03T00:00:08.463923+00:00",
+  "method": "Read-only local scan of tracked plus non-ignored untracked files; known credential/private-key patterns and credential-bearing URLs. Values are not recorded. Manual final-diff and project-config review complement the scan. Not an external secrets-service certification.",
+  "candidate_files": 547,
+  "text_files_scanned": 238,
+  "binary_files_classified": 309,
+  "secret_pattern_hits": [],
+  "absolute_local_path_files": [],
+  "forbidden_runtime_or_local_candidates": [],
+  "tracked_changes": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    ".storybook/manifest-imports.ts",
+    "docs/PROGRESS.md",
+    "docs/ROADMAP.md",
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "src/main.tsx"
+  ],
+  "untracked_count": 464,
+  "staged_paths": [],
+  "existing_dev_dependency_ranges_unchanged_from_HEAD": true,
+  "existing_resolved_versions_changed_from_HEAD": [],
+  "added_lock_packages": [
+    "node_modules/@remix-run/route-pattern",
+    "node_modules/cookie-es",
+    "node_modules/react-router"
+  ],
+  "runtime_dependency_diff": {
+    "react-router": {
+      "before": null,
+      "after": "8.5.3"
+    }
+  },
+  "candidate_bytes": 203361707,
+  "largest_candidates": [
+    {
+      "path": "explorations/other-space/round-two/assets/g-chaos.png",
+      "bytes": 3822084
+    },
+    {
+      "path": "explorations/other-space/round-two/assets/e-collage.png",
+      "bytes": 3589590
+    },
+    {
+      "path": "explorations/other-space/round-two/evidence/atlas-desktop.png",
+      "bytes": 2999880
+    },
+    {
+      "path": "explorations/other-space/round-two/assets/f-world.png",
+      "bytes": 2699191
+    },
+    {
+      "path": "explorations/other-space/round-two/evidence/e-desktop-full.png",
+      "bytes": 2439975
+    },
+    {
+      "path": "explorations/other-space/round-two/evidence/g-desktop-full.png",
+      "bytes": 2252776
+    },
+    {
+      "path": "docs/stage-3/evidence/artworks-desktop.png",
+      "bytes": 2156707
+    },
+    {
+      "path": "docs/stage-5/floating-controls/evidence/site/artworks-desktop.png",
+      "bytes": 2146799
+    },
+    {
+      "path": "src/website/assets/weather-master.png",
+      "bytes": 2105285
+    },
+    {
+      "path": "explorations/other-space/round-two/evidence/g-desktop.png",
+      "bytes": 2095655
+    }
+  ]
+}

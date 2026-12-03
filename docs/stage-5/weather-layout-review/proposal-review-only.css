@@ -1,0 +1,5 @@
+/* REVIEW ONLY: injected into the browser; not production CSS. */
+@media(min-width:641px){
+ .other-space .weather-stage {max-width:calc((100svh - 240px) * 1.5);margin-inline:auto;container-type:inline-size;}
+ .other-space .weather-stage .weather-note {font-size:clamp(15px,2.2cqw,32px);}
+}

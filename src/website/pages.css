@@ -1,0 +1,170 @@
+/* Feature-local compositions extend the approved D world. */
+.other-space .site-index { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:20px; font:11px 'Courier New',monospace; }
+.other-space .site-index a { display:inline-flex; align-items:center; min-height:44px; }
+.other-space .footer-d { --focus-ring:#f9eb70; }
+.other-space .page-title { font-size:clamp(66px,9.5vw,150px); font-weight:600; letter-spacing:-.075em; line-height:.91; margin:28px 0; }
+.other-space .page-title em, .other-space .inner-space em { font-family:Georgia,serif; font-weight:400; }
+.other-space .text-link { display:inline-flex; align-items:center; min-height:44px; font-size:14px; font-weight:600; }
+.other-space .back-link { display:block; width:fit-content; padding:12px 0; margin-bottom:35px; font:12px 'Courier New',monospace; }
+.other-space .programme-intro { padding:60px 5% 55px; background:#f7c8db; }
+.other-space .programme-intro p:not(.r-fine) { font-size:20px; margin:28px 0; }
+.other-space .exhibition-poster { position:relative; min-height:780px; overflow:hidden; }
+.other-space .exhibition-poster > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.other-space .poster-copy { position:relative; z-index:1; padding:65px 5%; max-width:47%; }
+.other-space .poster-copy h2 { font-size:clamp(75px,10.5vw,160px); line-height:.86; letter-spacing:-.075em; font-weight:600; margin:45px 0 35px; }
+.other-space .poster-copy h2 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .poster-copy p { margin:20px 0; font:13px/1.7 'Courier New',monospace; }
+.other-space .poster-aside { position:absolute; right:5%; top:7%; transform:rotate(9deg); padding:22px; border-radius:50%; background:#f9eb70; font:24px/1.1 Georgia,serif; }
+.other-space .poster-weather { min-height:950px; background:#d3b9d1; }
+.other-space .poster-weather > img { top:auto; height:78%; object-position:50% 100%; }
+.other-space .poster-weather .poster-copy { max-width:100%; padding-bottom:400px; }
+.other-space .poster-weather .poster-copy h2 { margin:35px 0 20px; max-width:900px; }
+.other-space .weather-ticket { position:absolute; right:6%; bottom:10%; background:#f9eb70; border:2px solid; box-shadow:6px 6px 0; padding:20px; transform:rotate(8deg); font:700 22px/1 Arial,sans-serif; }
+.other-space .detail-heading { padding:15px 5% 60px; }
+.other-space .detail-heading p { font-size:22px; max-width:560px; margin:30px 0; }
+.other-space .artist-links { display:flex; flex-wrap:wrap; gap:12px 28px; font:13px 'Courier New',monospace; }
+.other-space .artist-links a { display:inline-flex; min-height:44px; align-items:center; }
+.other-space .detail-weather { background:#d9c4db; }
+.other-space .detail-image { margin:0; background:#cfdfa9; }
+.other-space .detail-image img { width:100%; height:auto; }
+.other-space .detail-image figcaption, .other-space .artist-row figcaption { padding:14px 5%; font:11px/1.6 'Courier New',monospace; }
+.other-space .curatorial { padding:90px 6%; background:#f7c8db; }
+.other-space .curatorial > div { display:grid; grid-template-columns:1fr 1fr; gap:30px 8%; }
+.other-space .curatorial .r-kicker { grid-column:1/-1; }
+.other-space .curatorial h2, .other-space .about-letter h2, .other-space .creation-notes h2, .other-space .visit-note h2, .other-space .access-note h2 { font-size:clamp(44px,5.8vw,88px); line-height:.95; letter-spacing:-.06em; font-weight:600; }
+.other-space .curatorial h2 em, .other-space .about-page h2 em, .other-space .visit-page h2 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .curatorial p { margin-bottom:24px; max-width:550px; font-size:18px; }
+.other-space .curatorial .r-fine { font-size:11px; margin-top:25px; }
+.other-space .artists-intro, .other-space .artworks-intro { padding:65px 5% 75px; }
+.other-space .artists-intro { background:#f9eb70; }
+.other-space .artists-intro > p, .other-space .artworks-intro > p { font-size:21px; margin-top:35px; }
+.other-space .artist-row { display:grid; grid-template-columns:70px 1fr 1fr; gap:28px 5%; padding:80px 5%; scroll-margin-top:25px; }
+.other-space .artist-number { font:italic 52px Georgia,serif; }
+.other-space .artist-name h2 { font-size:clamp(64px,8vw,124px); line-height:.88; letter-spacing:-.075em; font-weight:600; margin:30px 0; }
+.other-space .artist-name h2 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .artist-quote { max-width:360px; font:italic 25px/1.25 Georgia,serif; }
+.other-space .artist-row figure { min-width:0; margin:0; align-self:center; }
+.other-space .artist-row figure img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:50% 50% 8% 50%; }
+.other-space .artist-bio { grid-column:2/4; max-width:560px; font-size:18px; }
+.other-space .artist-bio a { margin-top:18px; }
+.other-space .artist-1 { background:#f7c8db; }
+.other-space .artist-1 figure img { object-position:92% 50%; transform:rotate(-5deg); border-radius:0; }
+.other-space .artist-2 { background:#d9c4db; }
+.other-space .artist-2 figure img { object-position:20% 50%; }
+.other-space .artist-disclosure, .other-space .artwork-credits { padding:30px 6%; max-width:850px; }
+.other-space .artworks-intro { background:#f7c8db; }
+.other-space .artworks-intro .r-fine { font-size:12px; max-width:650px; margin-top:25px; }
+.other-space .artwork-caption { position:relative; z-index:2; padding:30px 5%; background:#dce7b8; }
+.other-space .artwork-caption p { margin-top:10px; }
+.other-space .artworks-page .d-photo-wrap { top:0; }
+.other-space .weather-artwork { background:#d3b9d1; }
+.other-space .weather-heading { padding:65px 5% 40px; }
+.other-space .weather-heading h2 { font-size:clamp(56px,8vw,120px); font-weight:600; line-height:.91; letter-spacing:-.07em; margin:30px 0 20px; }
+.other-space .weather-heading h2 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .weather-heading > p { font-size:21px; }
+.other-space .weather-stage { position:relative; aspect-ratio:3/2; overflow:hidden; isolation:isolate; }
+.other-space .weather-stage > img:first-child { width:100%; height:100%; object-fit:cover; }
+.other-space .weather-stage .weather-cloud { position:absolute; width:25%; height:auto; left:49%; top:31%; transform:translate(calc(var(--cloud-x) * 4), calc(var(--cloud-y) * 5.2)); transition:transform 1.7s cubic-bezier(.2,.7,.2,1); filter:drop-shadow(2px 8px 10px #39224730); }
+.other-space .weather-note { position:absolute; right:5%; bottom:16%; font:clamp(16px,2.2vw,32px)/1.1 'Bradley Hand','Comic Sans MS',cursive; transform:rotate(7deg); }
+.other-space .weather-note em { font-family:Georgia,serif; }
+.other-space .weather-controls { display:grid; grid-template-columns:1fr 1fr; gap:30px 8%; padding:35px 5%; border-top:1px solid #715a7c; background:#e9d6e9; }
+.other-space .weather-release { border-radius:40px; padding:14px 30px; min-width:160px; }
+.other-space .weather-status { max-width:430px; margin-top:18px; font-size:16px; }
+.other-space .wind-control { display:flex; flex-wrap:wrap; align-items:center; gap:12px; align-content:center; font:12px 'Courier New',monospace; }
+.other-space .wind-control input { width:100%; height:44px; accent-color:#392247; }
+.other-space .wind-control output { min-height:20px; }
+.other-space .weather-instructions { padding:0 5% 35px; background:#e9d6e9; max-width:none; }
+.other-space .about-manifesto { position:relative; padding:65px 6%; background:#f9eb70; }
+.other-space .about-manifesto h1 { font-size:clamp(80px,13vw,200px); font-weight:600; line-height:.85; letter-spacing:-.08em; margin:50px 0; }
+.other-space .about-manifesto h1 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .about-manifesto > p { font-size:24px; max-width:500px; }
+.other-space .about-stamp { position:absolute; right:8%; top:28%; transform:rotate(10deg); background:#f7c8db; border:2px solid; box-shadow:7px 7px 0; border-radius:50%; width:200px; height:200px; display:flex; flex-direction:column; justify-content:center; align-items:center; font-size:26px; font-weight:700; line-height:1; }
+.other-space .about-stamp em { font:italic 31px Georgia,serif; }
+.other-space .about-letter { display:grid; grid-template-columns:1fr 1fr; gap:8%; padding:100px 6%; background:#f7c8db; }
+.other-space .about-letter h2 { margin:30px 0; }
+.other-space .about-letter p { max-width:520px; font-size:18px; margin:20px 0; }
+.other-space .about-lemon { position:relative; margin:0; align-self:center; min-width:0; }
+.other-space .about-lemon img { width:100%; aspect-ratio:.9; object-fit:cover; object-position:0% 100%; border-radius:50% 50% 10% 50%; }
+.other-space .about-lemon figcaption { margin:25px; font:italic 24px/1.15 Georgia,serif; transform:rotate(-5deg); }
+.other-space .creation-notes { display:grid; grid-template-columns:1fr 1fr; gap:35px 8%; padding:80px 6%; }
+.other-space .creation-notes > .r-kicker { grid-column:1/-1; }
+.other-space .creation-notes p { font-size:16px; margin-bottom:24px; max-width:580px; }
+.other-space .visit-arrival { position:relative; padding:65px 5% 170px; overflow:hidden; background:#d9c4db; }
+.other-space .visit-arrival .page-title { position:relative; z-index:1; margin:60px 0; }
+.other-space .visit-arrival > img { position:absolute; right:4%; width:40%; bottom:5%; transform:rotate(-8deg); }
+.other-space .visit-postmark { position:absolute; right:9%; top:22%; font:16px/1.2 'Courier New',monospace; padding:20px; border:2px dashed; border-radius:50%; transform:rotate(12deg); }
+.other-space .visit-note { display:grid; grid-template-columns:1fr 1fr; gap:8%; background:#f9eb70; padding:85px 6%; }
+.other-space .visit-note h2 { margin:30px 0; }
+.other-space .visit-note p { font-size:19px; margin:20px 0; max-width:540px; }
+.other-space .access-note { display:grid; grid-template-columns:1fr 1fr; gap:35px 8%; padding:90px 6%; background:#f7c8db; }
+.other-space .access-note dl { margin:0; }
+.other-space .access-note dl > div { border-top:1px solid; padding:22px 0; }
+.other-space .access-note dt { font:700 13px 'Courier New',monospace; }
+.other-space .access-note dd { margin:12px 0 0; font-size:17px; line-height:1.5; }
+.other-space .access-note > a { grid-column:2; }
+.other-space .not-found { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:3%; padding:65px 5% 100px; background:#f7c8db; }
+.other-space .not-found > img { width:100%; aspect-ratio:.8; object-fit:cover; object-position:70% center; border-radius:50% 50% 10% 10%; }
+.other-space .not-found p { font-size:18px; margin:30px 0; }
+.other-space .not-found-links { display:flex; flex-direction:column; gap:8px; align-items:start; }
+.other-space.route-loading { padding:12vh 6%; font:italic 32px Georgia,serif; }
+@media(max-width:1024px) {
+  .other-space .exhibition-poster { min-height:650px; }
+  .other-space .poster-weather { min-height:800px; }
+  .other-space .about-stamp { width:140px; height:140px; font-size:19px; right:4%; }
+  .other-space .about-stamp em { font-size:23px; }
+  .other-space .artist-row { grid-template-columns:45px 1fr 1fr; gap:25px 3%; }
+}
+@media(max-width:640px) {
+  .other-space .page-title { font-size:clamp(57px,16vw,94px); margin:25px 0; }
+  .other-space .programme-intro, .other-space .artists-intro, .other-space .artworks-intro { padding:40px 6% 45px; }
+  .other-space .programme-intro p:not(.r-fine), .other-space .artists-intro > p, .other-space .artworks-intro > p { font-size:17px; }
+  .other-space .exhibition-poster { min-height:0; display:flex; flex-direction:column; }
+  .other-space .poster-copy { max-width:none; padding:40px 6% 20px; }
+  .other-space .poster-copy h2 { font-size:clamp(70px,20vw,116px); margin:30px 0 25px; }
+  .other-space .exhibition-poster > img { position:static; width:100%; height:auto; aspect-ratio:1.1; object-position:65% center; }
+  .other-space .poster-aside { display:none; }
+  .other-space .poster-weather .poster-copy { padding-bottom:15px; }
+  .other-space .poster-weather > img { object-position:50% 100%; aspect-ratio:1.35; }
+  .other-space .weather-ticket { right:6%; bottom:8%; padding:12px; font-size:14px; }
+  .other-space .detail-heading { padding:10px 6% 40px; }
+  .other-space .detail-heading p { font-size:18px; }
+  .other-space .back-link { margin-bottom:20px; }
+  .other-space .curatorial { padding:50px 6%; }
+  .other-space .curatorial > div { display:block; }
+  .other-space .curatorial h2 { font-size:52px; margin:25px 0; }
+  .other-space .curatorial p { font-size:16px; }
+  .other-space .artist-row { grid-template-columns:30px 1fr; gap:25px 4%; padding:45px 6%; }
+  .other-space .artist-number { font-size:28px; }
+  .other-space .artist-name h2 { font-size:75px; }
+  .other-space .artist-quote { font-size:23px; }
+  .other-space .artist-row figure { grid-column:2; }
+  .other-space .artist-bio { grid-column:2; font-size:16px; }
+  .other-space .artist-row figcaption { padding-left:0; }
+  .other-space .artworks-intro .r-fine { font-size:11px; }
+  .other-space .weather-heading { padding:45px 6% 25px; }
+  .other-space .weather-heading h2 { font-size:clamp(48px,13.8vw,80px); }
+  .other-space .weather-heading > p { font-size:18px; }
+  .other-space .weather-note { bottom:24%; font-size:15px; right:4%; }
+  .other-space .weather-controls { grid-template-columns:1fr; padding:25px 6%; gap:25px; }
+  .other-space .weather-status { font-size:15px; }
+  .other-space .weather-instructions { padding:0 6% 30px; }
+  .other-space .about-manifesto { padding:40px 6%; }
+  .other-space .about-manifesto h1 { font-size:clamp(68px,19vw,115px); margin:35px 0; }
+  .other-space .about-manifesto > p { font-size:20px; }
+  .other-space .about-stamp { position:static; margin:30px 0 30px auto; width:125px; height:125px; font-size:18px; }
+  .other-space .about-letter, .other-space .creation-notes, .other-space .visit-note, .other-space .access-note { display:block; padding:50px 6%; }
+  .other-space .about-letter h2, .other-space .creation-notes h2, .other-space .visit-note h2, .other-space .access-note h2 { font-size:50px; margin:25px 0; }
+  .other-space .about-letter p, .other-space .visit-note p { font-size:17px; }
+  .other-space .about-lemon { margin-top:40px; }
+  .other-space .creation-notes > div { margin-top:30px; }
+  .other-space .visit-arrival { padding:40px 6% 180px; }
+  .other-space .visit-arrival .page-title { margin:45px 0 30px; font-size:clamp(55px,15.5vw,90px); }
+  .other-space .visit-postmark { display:none; }
+  .other-space .visit-arrival > img { width:65%; bottom:4%; }
+  .other-space .access-note dl { margin-top:35px; }
+  .other-space .not-found { display:flex; flex-direction:column; padding:40px 6% 60px; gap:35px; }
+  .other-space .not-found > img { aspect-ratio:1.2; }
+}
+
+.other-space .detail-weather .detail-heading { background:#d9c4db; }
+.other-space .poster-weather .poster-copy > p, .other-space .poster-weather .poster-copy > .text-link { background:#d3b9d1; width:fit-content; }

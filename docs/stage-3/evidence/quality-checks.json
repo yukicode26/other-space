@@ -1,0 +1,55 @@
+{
+  "started": "2026-12-02T14:08:34.940Z",
+  "checks": [
+    {
+      "name": "lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "durationMs": 2543
+    },
+    {
+      "name": "typescript",
+      "command": "npm exec --no -- tsc -b",
+      "exitCode": 0,
+      "durationMs": 2478
+    },
+    {
+      "name": "tests",
+      "command": "npm test",
+      "exitCode": 0,
+      "durationMs": 10293
+    },
+    {
+      "name": "coverage",
+      "command": "npm run test:coverage",
+      "exitCode": 0,
+      "durationMs": 12940
+    },
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exitCode": 0,
+      "durationMs": 3274
+    },
+    {
+      "name": "storybook-build",
+      "command": "npm run build-storybook",
+      "exitCode": 0,
+      "durationMs": 2880
+    },
+    {
+      "name": "final-lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "durationMs": 2393
+    }
+  ],
+  "finished": "2026-12-02T14:09:11.746Z",
+  "documentation_follow_up": {
+    "reason": "Correct feature-local import paths and explicit route render snippets in the generated Storybook manifest; no production behaviour change.",
+    "storybook_build": "passed, fresh repeat",
+    "final_lint": "passed, fresh repeat",
+    "manifest_validation": "HomePage, WeatherArtwork and WebsiteRoutes have correct local import paths; all route story snippets generated without errors.",
+    "standalone_home_style_check": "Passed seven HomePage stories after explicitly loading page CSS in the isolated Storybook preview; production files/build unchanged. Storybook build and final lint repeated successfully."
+  }
+}

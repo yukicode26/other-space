@@ -1,0 +1,2042 @@
+{
+  "started": "2026-12-02T03:39:46.411Z",
+  "checks": [
+    {
+      "name": "index 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 375 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "index 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1440 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "a 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 375 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "d 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 1440 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "e 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 375 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "e 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 1440 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "f 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 375 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "f 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 1440 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "g 320 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 320 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 320 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 320 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 375 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 375 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 375 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 375 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 375 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "g 768 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 768 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 768 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 768 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 1024 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 1024 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 1024 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 1024 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 1440 no-preference: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 1440 no-preference: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 1440 no-preference: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 1440 no-preference: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 1440 no-preference: axe",
+      "passed": true
+    },
+    {
+      "name": "index 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 375 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "index 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "index 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "index 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "index 1440 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "a 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "a 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "a 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "a 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "a 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "a 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "a 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "a 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "a 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "b 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "b 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "b 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "b 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "b 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "b 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "b 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "b 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "c 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "c 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "c 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "c 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "c 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "c 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "c 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "c 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 375 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "d 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "d 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "d 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "d 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "d 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "d 1440 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "e 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "e 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "e 375 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "e 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "e 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "e 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "e 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "e 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "e 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "e 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "e 1440 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "f 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "f 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "f 375 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "f 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "f 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "f 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "f 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "f 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "f 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "f 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "f 1440 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "g 320 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 320 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 320 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 320 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 320: no running animation",
+      "passed": true
+    },
+    {
+      "name": "g 375 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 375 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 375 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 375 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 375: no running animation",
+      "passed": true
+    },
+    {
+      "name": "g 375 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "g 768 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 768 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 768 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 768 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 768: no running animation",
+      "passed": true
+    },
+    {
+      "name": "g 1024 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 1024 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 1024 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 1024 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 1024: no running animation",
+      "passed": true
+    },
+    {
+      "name": "g 1440 reduce: no overflow",
+      "passed": true
+    },
+    {
+      "name": "g 1440 reduce: text and controls in viewport ",
+      "passed": true
+    },
+    {
+      "name": "g 1440 reduce: images loaded",
+      "passed": true
+    },
+    {
+      "name": "g 1440 reduce: system motion setting",
+      "passed": true
+    },
+    {
+      "name": "g 1440: no running animation",
+      "passed": true
+    },
+    {
+      "name": "g 1440 reduce: axe",
+      "passed": true
+    },
+    {
+      "name": "d: skip link first",
+      "passed": true
+    },
+    {
+      "name": "d: skip link targets main",
+      "passed": true
+    },
+    {
+      "name": "d: manual still keyboard control",
+      "passed": true
+    },
+    {
+      "name": "d: still mode stops motion",
+      "passed": true
+    },
+    {
+      "name": "d: keyboard range input",
+      "passed": true
+    },
+    {
+      "name": "d: live OS setting",
+      "passed": true
+    },
+    {
+      "name": "d: OS setting restore",
+      "passed": true
+    },
+    {
+      "name": "e: skip link first",
+      "passed": true
+    },
+    {
+      "name": "e: skip link targets main",
+      "passed": true
+    },
+    {
+      "name": "e: manual still keyboard control",
+      "passed": true
+    },
+    {
+      "name": "e: still mode stops motion",
+      "passed": true
+    },
+    {
+      "name": "e: live OS setting",
+      "passed": true
+    },
+    {
+      "name": "e: OS setting restore",
+      "passed": true
+    },
+    {
+      "name": "f: skip link first",
+      "passed": true
+    },
+    {
+      "name": "f: skip link targets main",
+      "passed": true
+    },
+    {
+      "name": "f: manual still keyboard control",
+      "passed": true
+    },
+    {
+      "name": "f: still mode stops motion",
+      "passed": true
+    },
+    {
+      "name": "f: keyboard range input",
+      "passed": true
+    },
+    {
+      "name": "f: live OS setting",
+      "passed": true
+    },
+    {
+      "name": "f: OS setting restore",
+      "passed": true
+    },
+    {
+      "name": "g: skip link first",
+      "passed": true
+    },
+    {
+      "name": "g: skip link targets main",
+      "passed": true
+    },
+    {
+      "name": "g: manual still keyboard control",
+      "passed": true
+    },
+    {
+      "name": "g: still mode stops motion",
+      "passed": true
+    },
+    {
+      "name": "g: keyboard range input",
+      "passed": true
+    },
+    {
+      "name": "g: live OS setting",
+      "passed": true
+    },
+    {
+      "name": "g: OS setting restore",
+      "passed": true
+    },
+    {
+      "name": "D 375: opens conversation",
+      "passed": true
+    },
+    {
+      "name": "D mobile: conversation immediately follows answer",
+      "passed": true
+    },
+    {
+      "name": "D 375: reply changes story",
+      "passed": true
+    },
+    {
+      "name": "D 375: alternate story",
+      "passed": true
+    },
+    {
+      "name": "D 375: closes conversation",
+      "passed": true
+    },
+    {
+      "name": "D 375: scale changes artwork",
+      "passed": true
+    },
+    {
+      "name": "E 375: arrow moves photographic cutout",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotation changes",
+      "passed": true
+    },
+    {
+      "name": "E 375: cutout stays within board at extremes",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 0",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 1",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 2",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 3",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 4",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 5",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 6",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 7",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 8",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 9",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 10",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 11",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 12",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 13",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 14",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 15",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 16",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 17",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 18",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 19",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 20",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 21",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 22",
+      "passed": true
+    },
+    {
+      "name": "E 375: rotated cutout stays within board 23",
+      "passed": true
+    },
+    {
+      "name": "E 375: new composition",
+      "passed": true
+    },
+    {
+      "name": "E 375: reset restores composition",
+      "passed": true
+    },
+    {
+      "name": "F 375: moves to reflection",
+      "passed": true
+    },
+    {
+      "name": "F 375: scene caption changes",
+      "passed": true
+    },
+    {
+      "name": "F 375: direct scene selection",
+      "passed": true
+    },
+    {
+      "name": "F 375: still-mode navigation",
+      "passed": true
+    },
+    {
+      "name": "F 375: transition disabled",
+      "passed": true
+    },
+    {
+      "name": "F 375: viewpoint changes geometry",
+      "passed": true
+    },
+    {
+      "name": "G 375: artwork invites composition",
+      "passed": true
+    },
+    {
+      "name": "G 375: keyboard stamp",
+      "passed": true
+    },
+    {
+      "name": "G 375: undo stamp",
+      "passed": true
+    },
+    {
+      "name": "G 375: bounded stamp count",
+      "passed": true
+    },
+    {
+      "name": "G 375: remix changes world",
+      "passed": true
+    },
+    {
+      "name": "G 375: remix starts fresh",
+      "passed": true
+    },
+    {
+      "name": "G 375: intensity changes composition",
+      "passed": true
+    },
+    {
+      "name": "G 375: reset all controls",
+      "passed": true
+    },
+    {
+      "name": "D 1440: opens conversation",
+      "passed": true
+    },
+    {
+      "name": "D 1440: reply changes story",
+      "passed": true
+    },
+    {
+      "name": "D 1440: alternate story",
+      "passed": true
+    },
+    {
+      "name": "D 1440: closes conversation",
+      "passed": true
+    },
+    {
+      "name": "D 1440: scale changes artwork",
+      "passed": true
+    },
+    {
+      "name": "E 1440: arrow moves photographic cutout",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotation changes",
+      "passed": true
+    },
+    {
+      "name": "E 1440: cutout stays within board at extremes",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 0",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 1",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 2",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 3",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 4",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 5",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 6",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 7",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 8",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 9",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 10",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 11",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 12",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 13",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 14",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 15",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 16",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 17",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 18",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 19",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 20",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 21",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 22",
+      "passed": true
+    },
+    {
+      "name": "E 1440: rotated cutout stays within board 23",
+      "passed": true
+    },
+    {
+      "name": "E 1440: new composition",
+      "passed": true
+    },
+    {
+      "name": "E 1440: reset restores composition",
+      "passed": true
+    },
+    {
+      "name": "E: pointer drag changes position",
+      "passed": true
+    },
+    {
+      "name": "E: unfocused skip link remains outside viewport",
+      "passed": true
+    },
+    {
+      "name": "F 1440: moves to reflection",
+      "passed": true
+    },
+    {
+      "name": "F 1440: scene caption changes",
+      "passed": true
+    },
+    {
+      "name": "F 1440: direct scene selection",
+      "passed": true
+    },
+    {
+      "name": "F 1440: still-mode navigation",
+      "passed": true
+    },
+    {
+      "name": "F 1440: transition disabled",
+      "passed": true
+    },
+    {
+      "name": "F 1440: viewpoint changes geometry",
+      "passed": true
+    },
+    {
+      "name": "G 1440: artwork invites composition",
+      "passed": true
+    },
+    {
+      "name": "G 1440: keyboard stamp",
+      "passed": true
+    },
+    {
+      "name": "G 1440: undo stamp",
+      "passed": true
+    },
+    {
+      "name": "G 1440: bounded stamp count",
+      "passed": true
+    },
+    {
+      "name": "G 1440: remix changes world",
+      "passed": true
+    },
+    {
+      "name": "G 1440: remix starts fresh",
+      "passed": true
+    },
+    {
+      "name": "G 1440: intensity changes composition",
+      "passed": true
+    },
+    {
+      "name": "G 1440: reset all controls",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture a is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to a",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture b is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to b",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture c is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to c",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture d is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to d",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture e is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to e",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture f is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to f",
+      "passed": true
+    },
+    {
+      "name": "Atlas mobile capture g is available",
+      "passed": true
+    },
+    {
+      "name": "Atlas links to g",
+      "passed": true
+    },
+    {
+      "name": "A–C source, assets, captures, entry points and interaction code preserved",
+      "passed": true
+    },
+    {
+      "name": "All 83 original project files unchanged",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "violations": [],
+  "runtimeErrors": [],
+  "finished": "2026-12-02T03:40:02.608Z",
+  "passed": 508,
+  "failed": 0
+}

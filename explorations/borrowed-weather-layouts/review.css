@@ -1,0 +1,74 @@
+/* All changes are scoped to this review-only root, never production. */
+.layout-index { padding:60px 6%; min-height:100vh; }
+.layout-index h1 { font-size:clamp(54px,8vw,120px); line-height:.95; letter-spacing:-.06em; margin:30px 0; }
+.layout-index h1 em { font-family:Georgia,serif; font-weight:400; }
+.layout-index > p { max-width:760px; margin:25px 0; font-size:19px; }
+.review-choices { display:grid; grid-template-columns:1fr 1fr; gap:0 8%; margin-top:50px; }
+.review-choices article { padding:30px 0; border-top:1px solid; }
+.review-choices h2 { font-size:26px; }
+.review-choices p { margin:15px 0; max-width:500px; }
+.review-choices a { min-height:44px; display:inline-flex; align-items:center; }
+.other-space .layout-review-banner { display:flex; justify-content:space-between; gap:20px; padding:16px 5%; background:#f9eb70; font:12px 'Courier New',monospace; }
+.other-space .layout-review-banner a { display:inline-flex; min-height:44px; align-items:center; }
+.other-space .layout-curatorial { padding:70px 6%; background:#f7c8db; }
+.other-space .layout-curatorial h2 { font-size:clamp(44px,5vw,76px); line-height:1; letter-spacing:-.055em; margin:25px 0; }
+.other-space .layout-curatorial h2 em { font-family:Georgia,serif; font-weight:400; }
+.other-space .layout-curatorial p { max-width:640px; margin:25px 0; font-size:19px; }
+@media(min-width:641px) {
+ .other-space[data-layout='a'] .weather-stage { max-width:calc((100svh - 240px)*1.5); margin-inline:auto; container-type:inline-size; }
+ .other-space[data-layout='a'] .weather-note { font-size:clamp(15px,2.2cqw,32px); }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-stage { max-height:calc(100svh - 48px); }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-stage > img:first-child { object-position:50% 100%; }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-cloud { left:68%; top:30%; transform:translate(calc(var(--cloud-x) * 1.333333),calc(var(--cloud-y) * 5.2)); }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-note { font-size:clamp(16px,2.2vw,28px); bottom:24%; }
+ /* B: a loan slip rests just beyond the image, leaving the bowl untouched. */
+ .other-space[data-layout='b'] .weather-interaction { position:relative; max-width:calc((100svh - 48px)*2.1); margin-inline:auto; padding-bottom:40px; }
+ .other-space[data-layout='b'] .weather-controls { position:absolute; z-index:2; left:24px; bottom:4px; width:min(720px,calc(100% - 48px)); padding:8px 16px; display:grid; grid-template-columns:1.3fr 1fr; gap:20px; background:#fff7b4; border:1px solid #392247; border-left-width:5px; box-shadow:4px 4px 0 #392247; border-radius:0 20px 0 0; }
+ .other-space[data-layout='b'] .weather-controls > div { display:flex; align-items:center; gap:14px; }
+ .other-space[data-layout='b'] .weather-release { min-width:124px; padding:10px 16px; flex:none; }
+ .other-space[data-layout='b'] .weather-status { margin:0; font-size:11px; line-height:1.35; max-width:180px; }
+ .other-space[data-layout='b'] .wind-control { display:grid; grid-template-columns:1fr auto; gap:0 10px; font-size:10px; line-height:1.2; }
+ .other-space[data-layout='b'] .wind-control input { grid-column:1/-1; grid-row:2; height:44px; min-width:0; }
+ .other-space[data-layout='b'] .wind-control output { grid-column:2; grid-row:1; min-height:0; font-size:9px; }
+ .other-space[data-layout='b'] .weather-instructions { padding-top:20px; background:#d3b9d1; }
+ /* C: controls occupy a separate exhibition label; no image overlay. */
+ .other-space[data-layout='c'] .weather-interaction { display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,19vw,280px); align-items:center; max-width:calc(100svh * 2.1 + clamp(200px,19vw,280px)); margin-inline:auto; }
+ .other-space[data-layout='c'] .weather-stage { max-height:100svh; }
+ .other-space[data-layout='c'] .weather-controls { display:flex; flex-direction:column; justify-content:center; gap:24px; padding:24px; background:#fff7b4; border:0; border-left:1px solid; min-width:0; align-self:stretch; }
+ .other-space[data-layout='c'] .weather-controls::before { content:'WEATHER\aON LOAN.'; white-space:pre-line; font:italic clamp(26px,2.4vw,36px)/.95 Georgia,serif; letter-spacing:-.045em; padding-bottom:18px; border-bottom:1px dashed; }
+ .other-space[data-layout='c'] .weather-release { min-width:0; width:100%; padding:12px; }
+ .other-space[data-layout='c'] .weather-status { margin-top:14px; font-size:13px; line-height:1.4; }
+ .other-space[data-layout='c'] .wind-control { font-size:11px; gap:6px; }
+ .other-space[data-layout='c'] .wind-control input { min-width:0; height:44px; }
+ .other-space[data-layout='c'] .weather-instructions { background:#d3b9d1; padding-top:22px; }
+}
+@media(min-width:641px) and (max-width:1100px) {
+ .other-space[data-layout='b'] .weather-stage { max-height:calc(100svh - 112px); }
+ .other-space[data-layout='b'] .weather-interaction { padding-bottom:0; max-width:none; }
+ .other-space[data-layout='b'] .weather-controls { position:relative; left:auto; bottom:auto; margin:0 16px 12px; width:calc(100% - 32px); }
+ .other-space[data-layout='c'] .weather-controls { padding:18px; }
+}
+@media(max-width:640px) { .review-choices { display:block; } .other-space .layout-review-banner { flex-direction:column; gap:8px; } }
+/* Explicit dimensions keep the dramatic image width when its empty wall is trimmed. */
+@media(min-width:641px) {
+ .other-space[data-layout='b'] .weather-interaction { container-type:inline-size; }
+ .other-space[data-layout='b'] .weather-stage { width:100%; aspect-ratio:auto; height:min(calc(100svh - 48px),66.666667cqw); }
+ .other-space[data-layout='c'] .weather-stage { width:100%; aspect-ratio:auto; height:min(100svh,calc((100vw - clamp(200px,19vw,280px))*.66666667)); }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-release { background:#392247; color:#fff7b4; border:1px solid #392247; border-radius:40px; }
+ .other-space:is([data-layout='b'],[data-layout='c']) .weather-release:hover { background:#50325e; }
+}
+@media(min-width:641px) and (max-width:1100px) {
+ .other-space[data-layout='b'] .weather-stage { height:min(calc(100svh - 112px),66.666667cqw); }
+}
+@media(min-width:641px) {
+ .other-space[data-layout='b'] .wind-control input:focus-visible { outline:2px solid #392247; outline-offset:0; }
+}
+@media(min-width:641px) {
+ .other-space[data-layout='b'] .weather-cloud { top:28%; }
+ .other-space[data-layout='b'] .weather-status { font-size:12px; }
+ .other-space[data-layout='b'] .wind-control { font-size:11px; }
+ .other-space[data-layout='b'] .wind-control output { font-size:10px; }
+ .other-space:is([data-layout='b'],[data-layout='c']) .wind-control input:focus-visible { outline:2px solid #392247; outline-offset:0; }
+}
+
+@media(min-width:641px) { .other-space[data-layout='c'] .weather-controls { min-height:400px; } }

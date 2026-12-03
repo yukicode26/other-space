@@ -1,0 +1,4 @@
+@import '../../src/index.css';
+@import './preview.css';
+@source '../../src/components';
+@source './*.tsx';

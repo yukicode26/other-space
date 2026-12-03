@@ -1,0 +1,89 @@
+{
+  "recorded_utc": "2026-12-02T11:27:31.546696+00:00",
+  "stage": "Stage 1 implemented; stop at Stage 2 human review",
+  "logic_tests": {
+    "files": 1,
+    "passed": 12,
+    "fresh": true
+  },
+  "focused_storybook_tests": {
+    "passed": 7,
+    "a11y_failure_mode": "error",
+    "fresh": true
+  },
+  "full_test_suite": {
+    "files": 28,
+    "passed": 87,
+    "duration_seconds": 9.43,
+    "fresh": true
+  },
+  "coverage": {
+    "statements": 97.25,
+    "branches": 92.9,
+    "functions": 96.77,
+    "lines": 98.75,
+    "scope": "Existing components/examples/showcase and new production website; excludes explorations"
+  },
+  "browser": {
+    "passed": 427,
+    "failed": 0,
+    "axe_violations": 0,
+    "runtime_errors": 0,
+    "source": "browser-verification.json"
+  },
+  "performance": {
+    "median_lcp_ms": 1296,
+    "maximum_cls": 0,
+    "cold_runs": 3,
+    "navigation_and_resource_transfer_bytes": [
+      398971,
+      398971,
+      398971
+    ],
+    "renderer_task_samples": [
+      157,
+      154,
+      164
+    ],
+    "renderer_long_tasks_over_50ms": [
+      0,
+      0,
+      0
+    ],
+    "source": "performance.json",
+    "field_metrics": false
+  },
+  "lint": "passed before and after builds",
+  "typescript": "tsc -b passed",
+  "build": "passed",
+  "storybook_build": {
+    "status": "passed",
+    "stories": 75,
+    "docs": 22,
+    "homepage_manifest_import": "import { HomePage } from './website/HomePage.tsx';",
+    "warnings": "Existing empty MDX-glob and generated large-chunk warnings"
+  },
+  "native_storybook_mcp": {
+    "discovery_and_docs": "succeeded",
+    "new_page_available": true,
+    "live_import_metadata": "Existing server caches pre-adapter import; restart needed. Fresh built manifest has the correct feature-local import.",
+    "test_run_and_stories_preview_tools": "not exposed; CLI tests and direct browser capture used"
+  },
+  "ci": "Actual workflow inspected; unchanged; remote CI not run",
+  "security": "No packages changed/installed. Inherited moderate development findings retained; no fresh registry audit.",
+  "artwork": "Original master preserved; approved 1536px JPEG byte-identical; responsive derivatives only; no regeneration",
+  "not_performed": [
+    "Safari/Firefox",
+    "Physical-device checks",
+    "Screen-reader checks",
+    "Native browser zoom UI",
+    "Field performance",
+    "Remote CI",
+    "Stage 3",
+    "Dependency installation",
+    "Commit",
+    "Push",
+    "Deploy"
+  ],
+  "verification_scope_note": "The last built-site run includes the actual review URL and every comparison screenshot loading successfully."
+}

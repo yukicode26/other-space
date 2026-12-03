@@ -1,0 +1,2227 @@
+{
+  "started": "2026-12-02T23:56:03.898Z",
+  "site": "http://127.0.0.1:4173",
+  "prototype": "http://127.0.0.1:5175/d.html",
+  "checks": [
+    {
+      "name": "320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "320 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference closed: axe",
+      "passed": true
+    },
+    {
+      "name": "375 no-preference open: axe",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "640 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "641 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "768 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1024 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference closed: axe",
+      "passed": true
+    },
+    {
+      "name": "1440 no-preference open: axe",
+      "passed": true
+    },
+    {
+      "name": "320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "320 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "320 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "320 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "320 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "320 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "320 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "320 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "375 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "375 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "375 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "375 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "375 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "375 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "375 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "375 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375 reduce closed: axe",
+      "passed": true
+    },
+    {
+      "name": "375 reduce open: axe",
+      "passed": true
+    },
+    {
+      "name": "640 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "640 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "640 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "640 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "640 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "640 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "640 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "640 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "640 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "640 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "641 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "641 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "641 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "641 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "641 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "641 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "641 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "641 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "641 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "641 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "768 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "768 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "768 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "768 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "768 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "768 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "768 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "768 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1024 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce closed: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce I got lost scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce Just looking scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce Surprise me scale 0: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 0: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: I got lost",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce I got lost scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: Just looking",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce Just looking scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce Surprise me scale 100: text/controls within viewport ",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: panel clears .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: panel clears .d-title-block > p",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: panel clears .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce 100: panel clears .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce closed: axe",
+      "passed": true
+    },
+    {
+      "name": "1440 reduce open: axe",
+      "passed": true
+    },
+    {
+      "name": "375: skip link first",
+      "passed": true
+    },
+    {
+      "name": "375: skip targets main",
+      "passed": true
+    },
+    {
+      "name": "375: reply follows trigger",
+      "passed": true
+    },
+    {
+      "name": "375: focused panel fully readable",
+      "passed": true
+    },
+    {
+      "name": "375: Escape closes and restores focus",
+      "passed": true
+    },
+    {
+      "name": "375: range End",
+      "passed": true
+    },
+    {
+      "name": "375: range Home",
+      "passed": true
+    },
+    {
+      "name": "375: range arrow",
+      "passed": true
+    },
+    {
+      "name": "375: animation 100ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "375: animation 350ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "375: animation 700ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "375: animation 1500ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "375: manual still cancels all owned animation",
+      "passed": true
+    },
+    {
+      "name": "375: live system reduced motion",
+      "passed": true
+    },
+    {
+      "name": "375: live preference restored",
+      "passed": true
+    },
+    {
+      "name": "375: rapid reopen stays at greeting",
+      "passed": true
+    },
+    {
+      "name": "768: skip link first",
+      "passed": true
+    },
+    {
+      "name": "768: skip targets main",
+      "passed": true
+    },
+    {
+      "name": "768: reply follows trigger",
+      "passed": true
+    },
+    {
+      "name": "768: focused panel fully readable",
+      "passed": true
+    },
+    {
+      "name": "768: Escape closes and restores focus",
+      "passed": true
+    },
+    {
+      "name": "768: range End",
+      "passed": true
+    },
+    {
+      "name": "768: range Home",
+      "passed": true
+    },
+    {
+      "name": "768: range arrow",
+      "passed": true
+    },
+    {
+      "name": "768: animation 100ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "768: animation 350ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "768: animation 700ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "768: animation 1500ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "768: manual still cancels all owned animation",
+      "passed": true
+    },
+    {
+      "name": "768: live system reduced motion",
+      "passed": true
+    },
+    {
+      "name": "768: live preference restored",
+      "passed": true
+    },
+    {
+      "name": "768: rapid reopen stays at greeting",
+      "passed": true
+    },
+    {
+      "name": "1440: skip link first",
+      "passed": true
+    },
+    {
+      "name": "1440: skip targets main",
+      "passed": true
+    },
+    {
+      "name": "1440: reply follows trigger",
+      "passed": true
+    },
+    {
+      "name": "1440: focused panel fully readable",
+      "passed": true
+    },
+    {
+      "name": "1440: Escape closes and restores focus",
+      "passed": true
+    },
+    {
+      "name": "1440: range End",
+      "passed": true
+    },
+    {
+      "name": "1440: range Home",
+      "passed": true
+    },
+    {
+      "name": "1440: range arrow",
+      "passed": true
+    },
+    {
+      "name": "1440: animation 100ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "1440: animation 350ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "1440: animation 700ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "1440: animation 1500ms clears trigger",
+      "passed": true
+    },
+    {
+      "name": "1440: manual still cancels all owned animation",
+      "passed": true
+    },
+    {
+      "name": "1440: live system reduced motion",
+      "passed": true
+    },
+    {
+      "name": "1440: live preference restored",
+      "passed": true
+    },
+    {
+      "name": "1440: rapid reopen stays at greeting",
+      "passed": true
+    },
+    {
+      "name": "Touch emulation: answer and reply",
+      "passed": true
+    },
+    {
+      "name": "Touch emulation: scale input",
+      "passed": true
+    },
+    {
+      "name": "Touch emulation: Still mode",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .r-nav (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .r-nav",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-scene (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-scene",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-title-block h1 (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-photo-wrap (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-photo-wrap",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-answer (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-answer",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-sticker (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-sticker",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-scene-bottom (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-story (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-story",
+      "passed": true
+    },
+    {
+      "name": "375: approved geometry .d-lemon (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "375: approved typography .d-lemon",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .r-nav (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .r-nav",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-scene (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-scene",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-title-block h1 (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-title-block h1",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-photo-wrap (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-photo-wrap",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-answer (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-answer",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-sticker (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-sticker",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-scene-bottom (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-scene-bottom",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-story (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-story",
+      "passed": true
+    },
+    {
+      "name": "1440: approved geometry .d-lemon (difference 0.00px)",
+      "passed": true
+    },
+    {
+      "name": "1440: approved typography .d-lemon",
+      "passed": true
+    },
+    {
+      "name": "200% zoom reflow proxy: 720 CSS px at DPR 2, no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Image failure: title and telephone interaction remain available",
+      "passed": true
+    },
+    {
+      "name": "Image failure: written artwork works",
+      "passed": true
+    },
+    {
+      "name": "Original tracked changes are within approved Stage 3 scope",
+      "passed": true
+    },
+    {
+      "name": "All seven explorations preserved byte-for-byte",
+      "passed": true
+    },
+    {
+      "name": "Shared components and original showcase preserved; router and browser CI changes allowed",
+      "passed": true
+    },
+    {
+      "name": "Stage 2 comparison URL responds",
+      "passed": true
+    },
+    {
+      "name": "Comparison screenshots all load",
+      "passed": true
+    },
+    {
+      "name": "Comparison identifies the pending human review",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "violations": [],
+  "errors": [],
+  "comparisons": [
+    {
+      "width": 375,
+      "height": 900,
+      "reference": {
+        ".r-nav": {
+          "x": 0,
+          "y": 45,
+          "width": 375,
+          "height": 86,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-scene": {
+          "x": 0,
+          "y": 131,
+          "width": 375,
+          "height": 919.140625,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-title-block h1": {
+          "x": 22.5,
+          "y": 191,
+          "width": 330,
+          "height": 159.625,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "56.25px",
+          "tracking": "-3.9375px",
+          "lineHeight": "52.875px",
+          "display": "block"
+        },
+        ".d-photo-wrap": {
+          "x": 0,
+          "y": 507.125,
+          "width": 375,
+          "height": 326.078125,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-answer": {
+          "x": 22.5,
+          "y": 437.125,
+          "width": 204.421875,
+          "height": 50,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "12px",
+          "tracking": "normal",
+          "lineHeight": "16.2px",
+          "display": "inline-flex"
+        },
+        ".d-sticker": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "15.2px",
+          "display": "none"
+        },
+        ".d-scene-bottom": {
+          "x": 0,
+          "y": 940.296875,
+          "width": 375,
+          "height": 109.84375,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-story": {
+          "x": 0,
+          "y": 1050.140625,
+          "width": 375,
+          "height": 972.6875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-lemon": {
+          "x": 22.5,
+          "y": 1100.140625,
+          "width": 330,
+          "height": 330,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        }
+      },
+      "production": {
+        ".r-nav": {
+          "x": 0,
+          "y": 45,
+          "width": 375,
+          "height": 86,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-scene": {
+          "x": 0,
+          "y": 131,
+          "width": 375,
+          "height": 919.140625,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-title-block h1": {
+          "x": 22.5,
+          "y": 191,
+          "width": 330,
+          "height": 159.625,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "56.25px",
+          "tracking": "-3.9375px",
+          "lineHeight": "52.875px",
+          "display": "block"
+        },
+        ".d-photo-wrap": {
+          "x": 0,
+          "y": 507.125,
+          "width": 375,
+          "height": 326.078125,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-answer": {
+          "x": 22.5,
+          "y": 437.125,
+          "width": 204.421875,
+          "height": 50,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "12px",
+          "tracking": "normal",
+          "lineHeight": "16.2px",
+          "display": "inline-flex"
+        },
+        ".d-sticker": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "15.2px",
+          "display": "none"
+        },
+        ".d-scene-bottom": {
+          "x": 0,
+          "y": 940.296875,
+          "width": 375,
+          "height": 109.84375,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-story": {
+          "x": 0,
+          "y": 1050.140625,
+          "width": 375,
+          "height": 972.6875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-lemon": {
+          "x": 22.5,
+          "y": 1100.140625,
+          "width": 330,
+          "height": 330,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        }
+      },
+      "geometry": [
+        {
+          "selector": ".r-nav",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-scene",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-title-block h1",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-photo-wrap",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-answer",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-sticker",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-scene-bottom",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-story",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-lemon",
+          "maxDifferencePx": 0
+        }
+      ],
+      "heroMeanPixelDifference": 0.6948756132756133
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "reference": {
+        ".r-nav": {
+          "x": 0,
+          "y": 45,
+          "width": 1440,
+          "height": 102,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-scene": {
+          "x": 0,
+          "y": 147,
+          "width": 1440,
+          "height": 790,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-title-block h1": {
+          "x": 57.59375,
+          "y": 256.5,
+          "width": 619.203125,
+          "height": 296.4375,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "105.12px",
+          "tracking": "-7.3584px",
+          "lineHeight": "98.8128px",
+          "display": "block"
+        },
+        ".d-photo-wrap": {
+          "x": 0,
+          "y": 42,
+          "width": 1440,
+          "height": 895,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-answer": {
+          "x": 57.59375,
+          "y": 655.53125,
+          "width": 219.875,
+          "height": 56,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "13px",
+          "tracking": "normal",
+          "lineHeight": "17.55px",
+          "display": "inline-flex"
+        },
+        ".d-sticker": {
+          "x": 1237.0333251953125,
+          "y": 174.62705993652344,
+          "width": 157.745849609375,
+          "height": 157.74586486816406,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "19px",
+          "tracking": "normal",
+          "lineHeight": "18.05px",
+          "display": "flex"
+        },
+        ".d-scene-bottom": {
+          "x": 0,
+          "y": 860,
+          "width": 1440,
+          "height": 77,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-story": {
+          "x": 0,
+          "y": 937,
+          "width": 1440,
+          "height": 790.671875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "grid"
+        },
+        ".d-lemon": {
+          "x": 86.390625,
+          "y": 1027,
+          "width": 610.671875,
+          "height": 610.671875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        }
+      },
+      "production": {
+        ".r-nav": {
+          "x": 0,
+          "y": 45,
+          "width": 1440,
+          "height": 102,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-scene": {
+          "x": 0,
+          "y": 147,
+          "width": 1440,
+          "height": 790,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-title-block h1": {
+          "x": 57.59375,
+          "y": 256.5,
+          "width": 619.203125,
+          "height": 296.4375,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "105.12px",
+          "tracking": "-7.3584px",
+          "lineHeight": "98.8128px",
+          "display": "block"
+        },
+        ".d-photo-wrap": {
+          "x": 0,
+          "y": 42,
+          "width": 1440,
+          "height": 895,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        },
+        ".d-answer": {
+          "x": 57.59375,
+          "y": 655.53125,
+          "width": 219.875,
+          "height": 56,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "13px",
+          "tracking": "normal",
+          "lineHeight": "17.55px",
+          "display": "inline-flex"
+        },
+        ".d-sticker": {
+          "x": 1237.0333251953125,
+          "y": 174.62705993652344,
+          "width": 157.745849609375,
+          "height": 157.74586486816406,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "19px",
+          "tracking": "normal",
+          "lineHeight": "18.05px",
+          "display": "flex"
+        },
+        ".d-scene-bottom": {
+          "x": 0,
+          "y": 860,
+          "width": 1440,
+          "height": 77,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "flex"
+        },
+        ".d-story": {
+          "x": 0,
+          "y": 937,
+          "width": 1440,
+          "height": 790.671875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "grid"
+        },
+        ".d-lemon": {
+          "x": 86.390625,
+          "y": 1027,
+          "width": 610.671875,
+          "height": 610.671875,
+          "font": "Arial, Helvetica, sans-serif",
+          "size": "16px",
+          "tracking": "normal",
+          "lineHeight": "24px",
+          "display": "block"
+        }
+      },
+      "geometry": [
+        {
+          "selector": ".r-nav",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-scene",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-title-block h1",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-photo-wrap",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-answer",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-sticker",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-scene-bottom",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-story",
+          "maxDifferencePx": 0
+        },
+        {
+          "selector": ".d-lemon",
+          "maxDifferencePx": 0
+        }
+      ],
+      "heroMeanPixelDifference": 0
+    }
+  ],
+  "excludedLocalDiagnostics": [
+    "explorations/other-space/evidence/final-lint.log",
+    "explorations/other-space/evidence/prototype-build.log",
+    "explorations/other-space/evidence/starter-build.log",
+    "explorations/other-space/evidence/starter-coverage.log",
+    "explorations/other-space/evidence/starter-tests.log",
+    "explorations/other-space/evidence/storybook-build.log",
+    "explorations/other-space/round-two/evidence/final-lint.log",
+    "explorations/other-space/round-two/evidence/lint.log",
+    "explorations/other-space/round-two/evidence/prototype-build.log",
+    "explorations/other-space/round-two/evidence/starter-build.log",
+    "explorations/other-space/round-two/evidence/starter-coverage.log",
+    "explorations/other-space/round-two/evidence/starter-tests.log",
+    "explorations/other-space/round-two/evidence/storybook-build.log"
+  ],
+  "finished": "2026-12-02T23:56:30.023Z",
+  "passed": 427,
+  "failed": 0
+}

@@ -1,0 +1,157 @@
+{
+  "mobile": [
+    {
+      "width": 320,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "waiting",
+      "file": "before-detail-320-waiting.png"
+    },
+    {
+      "width": 320,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "west",
+      "file": "before-detail-320-west.png"
+    },
+    {
+      "width": 320,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "east",
+      "file": "before-detail-320-east.png"
+    },
+    {
+      "width": 320,
+      "route": "/artworks",
+      "state": "waiting",
+      "file": "before-gallery-320-waiting.png"
+    },
+    {
+      "width": 320,
+      "route": "/artworks",
+      "state": "west",
+      "file": "before-gallery-320-west.png"
+    },
+    {
+      "width": 320,
+      "route": "/artworks",
+      "state": "east",
+      "file": "before-gallery-320-east.png"
+    },
+    {
+      "width": 375,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "waiting",
+      "file": "before-detail-375-waiting.png"
+    },
+    {
+      "width": 375,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "west",
+      "file": "before-detail-375-west.png"
+    },
+    {
+      "width": 375,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "east",
+      "file": "before-detail-375-east.png"
+    },
+    {
+      "width": 375,
+      "route": "/artworks",
+      "state": "waiting",
+      "file": "before-gallery-375-waiting.png"
+    },
+    {
+      "width": 375,
+      "route": "/artworks",
+      "state": "west",
+      "file": "before-gallery-375-west.png"
+    },
+    {
+      "width": 375,
+      "route": "/artworks",
+      "state": "east",
+      "file": "before-gallery-375-east.png"
+    },
+    {
+      "width": 640,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "waiting",
+      "file": "before-detail-640-waiting.png"
+    },
+    {
+      "width": 640,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "west",
+      "file": "before-detail-640-west.png"
+    },
+    {
+      "width": 640,
+      "route": "/exhibitions/borrowed-weather",
+      "state": "east",
+      "file": "before-detail-640-east.png"
+    },
+    {
+      "width": 640,
+      "route": "/artworks",
+      "state": "waiting",
+      "file": "before-gallery-640-waiting.png"
+    },
+    {
+      "width": 640,
+      "route": "/artworks",
+      "state": "west",
+      "file": "before-gallery-640-west.png"
+    },
+    {
+      "width": 640,
+      "route": "/artworks",
+      "state": "east",
+      "file": "before-gallery-640-east.png"
+    }
+  ],
+  "resize": [
+    {
+      "left": 532.0250244140625,
+      "right": 692.2750244140625,
+      "width": 641,
+      "clipped": true,
+      "animations": [
+        {
+          "currentTime": 0,
+          "playState": "running"
+        }
+      ]
+    },
+    {
+      "left": 525.297607421875,
+      "right": 685.547607421875,
+      "width": 641,
+      "clipped": true,
+      "animations": [
+        {
+          "currentTime": 50.042999942928375,
+          "playState": "running"
+        }
+      ]
+    },
+    {
+      "left": 489.13043212890625,
+      "right": 649.3804321289062,
+      "width": 641,
+      "clipped": true,
+      "animations": [
+        {
+          "currentTime": 366.6029999429283,
+          "playState": "running"
+        }
+      ]
+    },
+    {
+      "left": 467.92498779296875,
+      "right": 628.1749877929688,
+      "width": 641,
+      "clipped": false,
+      "animations": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Please Hold",
+  "creator": "Original AI-assisted study created for OTHER SPACE",
+  "fictional_exhibition_artists": [
+    "Ada Moss",
+    "Remy Noon"
+  ],
+  "artist_attribution_note": "Fictional exhibition roles; not a claim of real authorship by real people.",
+  "generation_tool": "Built-in imagegen",
+  "original_prompt": "Use case: stylized-concept. Asset type: full-bleed original contemporary art image for the fictional independent gallery OTHER SPACE, concept BEAUTIFULLY STRANGE. Create a witty, meticulously art-directed surreal sculpture photograph, landscape 3:2. A gigantic glossy tomato-red vintage telephone handset, bent in a soft absurd U like a lounging creature, rests precariously across a tiny vivid cobalt-blue wooden chair. The handset is six times larger than the chair. A yellow coiled telephone cord snakes across the floor and ends in a small lemon. A pale pistachio seamless cyclorama floor and backdrop; strong studio light from upper right, tactile lacquer, believable soft shadows, startling material realism, crisp sculptural silhouette, charming visual humour. The sculpture occupies the centre-right with clean negative space on the left and some above for real HTML typography. Contemporary experimental art exhibition campaign, high-end editorial photography, bold primary colour with pale green, surreal scale, not a product advertisement. No typography, no letters, no logo, no watermark, no border, no website mockup. Do not imitate an existing artist or copyrighted character.",
+  "master": {
+    "file": "explorations/other-space/round-two/assets/d-strange.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "04e8a22e952f24cfe44a9039e517d7884c64a0f37cff553f224195dd27f60232"
+  },
+  "approval": "D creative direction and original artwork approved; Stage 1 production adaptation authorised; Stage 2 production review pending",
+  "rights": "No third-party visual input or external licence file supplied. Original generation provenance retained; no invented CC licence or exclusive copyright claim. Local font stacks do not redistribute font files.",
+  "derivatives": [
+    {
+      "file": "telephone-1280.jpg",
+      "width": 1280,
+      "height": 853,
+      "bytes": 180990,
+      "sha256": "b4334d666b8f4ce64b73db4a2c3fe97553b995756ac2d5d8dc3a35e207dcd4be",
+      "recipe": "sips JPEG quality 88, downsampled from original master; no composition edit"
+    },
+    {
+      "file": "telephone-1536.jpg",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 261879,
+      "sha256": "6b0a47d3545bc0a8679dfdf629fff51633be534a7f10edb4513376abfd9392d4",
+      "recipe": "Approved JPEG copied byte-for-byte"
+    },
+    {
+      "file": "telephone-640.jpg",
+      "width": 640,
+      "height": 426,
+      "bytes": 55309,
+      "sha256": "5ae3e8001486d346372f32c49cbc4e935a7219e2b4aeb382aeb90337a4174faa",
+      "recipe": "sips JPEG quality 88, downsampled from original master; no composition edit"
+    },
+    {
+      "file": "telephone-960.jpg",
+      "width": 960,
+      "height": 640,
+      "bytes": 116400,
+      "sha256": "4142f688167378e2abd8fd16ec0402cdd579ceac887eac18eb794c829ae40d63",
+      "recipe": "sips JPEG quality 88, downsampled from original master; no composition edit"
+    }
+  ],
+  "favicon": "public/other-space.svg: original code-drawn O monogram in the approved palette; no external asset"
+}

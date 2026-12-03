@@ -1,0 +1,15 @@
+{
+  "recorded": "2026-12-02T22:14:46.446952+00:00",
+  "human_approved": "B — Floating Controls: visual composition, artistic impact and slider usability satisfactory.",
+  "authorised": "Verify/document responsive cloud difference, implement B, fix unintended clipping/jumps, preserve mobile and all other approved work, run final checks.",
+  "final_human_approval": "received; all human acceptance criteria satisfied",
+  "commit_push_deploy": "not authorised",
+  "responsive_cloud_difference": "Verified intentional in approved exploration record; preserved.",
+  "unintended_defects_corrected": [
+    "obsolete transform after responsive resize",
+    "protected can-tip crop near1100×600 normal-flow breakpoint"
+  ],
+  "lesson_document": "CLOUD-AND-LESSONS.md",
+  "final_approval_record": "../../final/APPROVAL.json",
+  "design_freeze": "effective"
+}

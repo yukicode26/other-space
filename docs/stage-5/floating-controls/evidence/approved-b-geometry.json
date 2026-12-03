@@ -1,0 +1,65 @@
+[
+  {
+    "viewport": [
+      1280,
+      600
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1280,
+      800
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1440,
+      768
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1920,
+      600
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "maximumRelativeGeometryDifferencePx": 0
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "maximumRelativeGeometryDifferencePx": 0.328125
+  },
+  {
+    "viewport": [
+      768,
+      600
+    ],
+    "maximumRelativeGeometryDifferencePx": 0.25
+  },
+  {
+    "viewport": [
+      641,
+      600
+    ],
+    "maximumRelativeGeometryDifferencePx": 0.203125
+  }
+]

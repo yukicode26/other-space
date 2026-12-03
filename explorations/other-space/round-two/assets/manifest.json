@@ -1,0 +1,115 @@
+{
+  "recorded_utc": "2026-12-02T03:32:34.219829+00:00",
+  "generation_mode": "built-in",
+  "jpeg_derivative": "macOS sips, format jpeg, quality 88, no composition edit",
+  "assets": [
+    {
+      "concept": "D",
+      "title": "Please Hold",
+      "source": "Built-in imagegen tool, generated for OTHER SPACE",
+      "author_credit": "Original AI-assisted study, art direction for OTHER SPACE",
+      "status": "Candidate direction evidence; not production-approved",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts.json",
+      "prompt_key": "d",
+      "external_sources": [],
+      "rights_note": "No third-party visual assets supplied. No exclusive copyright claim for AI-assisted output.",
+      "files": [
+        {
+          "name": "d-strange.png",
+          "bytes": 1794369,
+          "sha256": "04e8a22e952f24cfe44a9039e517d7884c64a0f37cff553f224195dd27f60232"
+        },
+        {
+          "name": "d-strange.jpg",
+          "bytes": 261879,
+          "sha256": "6b0a47d3545bc0a8679dfdf629fff51633be534a7f10edb4513376abfd9392d4"
+        }
+      ]
+    },
+    {
+      "concept": "E",
+      "title": "In Pieces",
+      "source": "Built-in imagegen tool, generated for OTHER SPACE",
+      "author_credit": "Original AI-assisted study, art direction for OTHER SPACE",
+      "status": "Candidate direction evidence; not production-approved",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts.json",
+      "prompt_key": "e",
+      "external_sources": [],
+      "rights_note": "No third-party visual assets supplied. No exclusive copyright claim for AI-assisted output.",
+      "files": [
+        {
+          "name": "e-collage.png",
+          "bytes": 3589590,
+          "sha256": "f31699e7fa93755e4465a17f228aaf4d5c2023d2010fdcece037d07b4992b5c9"
+        },
+        {
+          "name": "e-collage.jpg",
+          "bytes": 798888,
+          "sha256": "6c33caed2f3854781ec0af5fe0897a3ffbba12cc66853401c1b25367d32d6d90"
+        }
+      ]
+    },
+    {
+      "concept": "F",
+      "title": "No Fixed Point",
+      "source": "Built-in imagegen tool, generated for OTHER SPACE",
+      "author_credit": "Original AI-assisted study, art direction for OTHER SPACE",
+      "status": "Candidate direction evidence; not production-approved",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts.json",
+      "prompt_key": "f",
+      "external_sources": [],
+      "rights_note": "No third-party visual assets supplied. No exclusive copyright claim for AI-assisted output.",
+      "files": [
+        {
+          "name": "f-world.png",
+          "bytes": 2699191,
+          "sha256": "c79b2bd396691fcbd584cf4383c7c28e79ad2b308e99a157d0966aab39777296"
+        },
+        {
+          "name": "f-world.jpg",
+          "bytes": 611351,
+          "sha256": "d125da3625daa7e1bdac51916fd87f313eaee0323be772e27f0f2d19a2c2aac5"
+        }
+      ]
+    },
+    {
+      "concept": "G",
+      "title": "Full Feeling",
+      "source": "Built-in imagegen tool, generated for OTHER SPACE",
+      "author_credit": "Original AI-assisted study, art direction for OTHER SPACE",
+      "status": "Candidate direction evidence; not production-approved",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts.json",
+      "prompt_key": "g",
+      "external_sources": [],
+      "rights_note": "No third-party visual assets supplied. No exclusive copyright claim for AI-assisted output.",
+      "files": [
+        {
+          "name": "g-chaos.png",
+          "bytes": 3822084,
+          "sha256": "65a5042f8492e2b387f44943b8776cce9382a8a1117738c2b2e3747a52574a0e"
+        },
+        {
+          "name": "g-chaos.jpg",
+          "bytes": 1168315,
+          "sha256": "a8a20e3fabc0abe147919f9b1f5558dcf4a76391720a41e6a584e6337b0548e5"
+        }
+      ]
+    }
+  ]
+}

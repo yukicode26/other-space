@@ -1,0 +1,3253 @@
+{
+  "started": "2026-12-02T14:09:54.248Z",
+  "site": "http://127.0.0.1:4180",
+  "checks": [
+    {
+      "name": "/ 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 no-preference: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 320 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 375 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 768 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1024 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/ 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/please-hold 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/borrowed-weather 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artists 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/artworks 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/about 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/visit 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/wrong-number 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: direct navigation / SPA fallback",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: one main and h1",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: page title",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: readable content within viewport ",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: motion preference",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: all images decoded",
+      "passed": true
+    },
+    {
+      "name": "/exhibitions/unknown 1440 reduce: axe WCAG A/AA + best practice",
+      "passed": true
+    },
+    {
+      "name": "Initial keyboard order starts with skip link",
+      "passed": true
+    },
+    {
+      "name": "Skip link focuses main",
+      "passed": true
+    },
+    {
+      "name": "Client navigation focuses main",
+      "passed": true
+    },
+    {
+      "name": "Still persists on client navigation",
+      "passed": true
+    },
+    {
+      "name": "Client navigation resets scroll",
+      "passed": true
+    },
+    {
+      "name": "Back restores route and scroll",
+      "passed": true
+    },
+    {
+      "name": "Forward restores route",
+      "passed": true
+    },
+    {
+      "name": "Deep refresh retains exhibition",
+      "passed": true
+    },
+    {
+      "name": "Direct hash navigation reaches artist",
+      "passed": true
+    },
+    {
+      "name": "Direct hash navigation reaches weather",
+      "passed": true
+    },
+    {
+      "name": "Keyboard releases cloud and sends east wind",
+      "passed": true
+    },
+    {
+      "name": "Keyboard sends west wind",
+      "passed": true
+    },
+    {
+      "name": "Keyboard steps wind",
+      "passed": true
+    },
+    {
+      "name": "Still disables cloud transition",
+      "passed": true
+    },
+    {
+      "name": "Return resets wind",
+      "passed": true
+    },
+    {
+      "name": "320 still=false wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "320 still=false wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "320 still=true wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "320 still=true wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "375 still=false wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "375 still=false wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "375 still=true wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "375 still=true wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "768 still=false wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "768 still=false wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "768 still=true wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "768 still=true wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1024 still=false wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1024 still=false wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1024 still=true wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1024 still=true wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1440 still=false wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1440 still=false wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1440 still=true wind=-100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "1440 still=true wind=100: cloud stays inside canvas",
+      "passed": true
+    },
+    {
+      "name": "Gallery telephone: I got lost",
+      "passed": true
+    },
+    {
+      "name": "Gallery telephone: Just looking",
+      "passed": true
+    },
+    {
+      "name": "Gallery telephone: Surprise me",
+      "passed": true
+    },
+    {
+      "name": "Gallery telephone Escape returns focus",
+      "passed": true
+    },
+    {
+      "name": "Live reduced motion removes cloud movement",
+      "passed": true
+    },
+    {
+      "name": "System reduced motion survives navigation",
+      "passed": true
+    },
+    {
+      "name": "Touch releases cloud",
+      "passed": true
+    },
+    {
+      "name": "Touch changes wind",
+      "passed": true
+    },
+    {
+      "name": "Touch returns cloud to calm",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /visit",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /exhibitions",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /about",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artworks",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artists",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /exhibitions/please-hold",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /exhibitions/borrowed-weather",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artists#ada-moss",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artists#remy-noon",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artworks#telephone",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artists#june-vale",
+      "passed": true
+    },
+    {
+      "name": "Internal link resolves /artworks#weather",
+      "passed": true
+    },
+    {
+      "name": "Missing artwork still exposes written choices",
+      "passed": true
+    },
+    {
+      "name": "All seven explorations preserved byte for byte",
+      "passed": true
+    },
+    {
+      "name": "Shared components, examples and original App unchanged",
+      "passed": true
+    },
+    {
+      "name": "Original telephone artwork and all response logic unchanged",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "violations": [],
+  "errors": [],
+  "screenshots": [
+    "home-mobile.png",
+    "exhibitions-mobile.png",
+    "please-hold-mobile.png",
+    "weather-mobile.png",
+    "artists-mobile.png",
+    "artworks-mobile.png",
+    "about-mobile.png",
+    "visit-mobile.png",
+    "not-found-mobile.png",
+    "unknown-exhibition-mobile.png",
+    "home-desktop.png",
+    "exhibitions-desktop.png",
+    "please-hold-desktop.png",
+    "weather-desktop.png",
+    "artists-desktop.png",
+    "artworks-desktop.png",
+    "about-desktop.png",
+    "visit-desktop.png",
+    "not-found-desktop.png",
+    "unknown-exhibition-desktop.png"
+  ],
+  "changedBaselineFiles": [
+    ".github/workflows/ci.yml",
+    ".storybook/manifest-imports.ts",
+    "docs/ROADMAP.md",
+    "package-lock.json",
+    "package.json",
+    "src/main.tsx",
+    "src/website/HomePage.tsx",
+    "src/website/telephone/TelephoneArtwork.tsx",
+    "src/website/useMotionPreference.ts",
+    "src/website/website.css"
+  ],
+  "finished": "2026-12-02T14:11:56.605Z",
+  "passed": 802,
+  "failed": 0
+}

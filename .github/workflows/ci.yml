@@ -37,6 +37,12 @@ jobs:
         run: npm run test:coverage
       - name: Build application
         run: npm run build
+      - name: Verify production routes, interactions and accessibility
+        run: node scripts/verify-stage4.mjs --serve
+      - name: Verify floating artwork visibility and responsive motion
+        run: node scripts/verify-floating-controls.mjs --serve
+      - name: Audit production dependencies
+        run: npm audit --omit=dev
       - name: Build Storybook
         run: npm run build-storybook
       - name: Final lint

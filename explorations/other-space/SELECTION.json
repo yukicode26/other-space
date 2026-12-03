@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-12-02T03:59:59.079981+00:00",
+  "direction": {
+    "id": "D",
+    "name": "BEAUTIFULLY STRANGE",
+    "status": "creative_direction_approved",
+    "reason": "The user approved D and requested preservation of its typography, colours, composition, original artwork, surreal atmosphere, playful oversized telephone and unusual interactive experience."
+  },
+  "approval_scope": {
+    "creative_direction": true,
+    "production_implementation_plan": "pending_user_approval",
+    "production_implementation_authorised": false,
+    "dependency_installation_authorised": false,
+    "final_production_visual_and_functional_approval": false,
+    "design_freeze": "pending_stage_5",
+    "commit_authorised": false,
+    "push_authorised": false,
+    "deployment_authorised": false
+  },
+  "other_concepts": {
+    "A": "preserved_not_selected",
+    "B": "preserved_not_selected",
+    "C": "preserved_not_selected",
+    "E": "preserved_not_selected",
+    "F": "preserved_not_selected",
+    "G": "preserved_not_selected"
+  },
+  "baseline": "approval-evidence/d-selection-baseline.json",
+  "prototype": "d.html",
+  "implementation_plan": "PRODUCTION-PLAN.md",
+  "approved_artwork": {
+    "file": "round-two/assets/d-strange.png",
+    "sha256": "04e8a22e952f24cfe44a9039e517d7884c64a0f37cff553f224195dd27f60232",
+    "creative_approval": "approved_with_D_direction",
+    "origin": "Built-in imagegen, generated for OTHER SPACE",
+    "prompt": "round-two/assets/prompts.json, key d",
+    "provenance": "round-two/assets/manifest.json, concept D",
+    "licensing_record": "No third-party source asset or external licence file supplied; retain platform terms/provenance in the production artwork register. No invented CC licence or exclusive copyright claim."
+  },
+  "representative_evidence": [
+    "round-two/evidence/d-desktop.png",
+    "round-two/evidence/d-mobile.png",
+    "round-two/evidence/d-conversation-1440.png",
+    "round-two/evidence/d-conversation-375.png"
+  ],
+  "implementation_stages": [
+    "Production homepage and telephone",
+    "Human visual and interaction review",
+    "Remaining pages and exhibition experiences",
+    "Full quality verification",
+    "Final human approval and design freeze"
+  ],
+  "next_action": "Wait for explicit approval of PRODUCTION-PLAN.md before starting Stage 1. Stage 3 follows explicit Stage 2 acceptance."
+}

@@ -1,0 +1,48 @@
+{
+  "started": "2026-12-02T22:34:07.661Z",
+  "checks": [
+    {
+      "name": "lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "durationMs": 3162
+    },
+    {
+      "name": "typescript",
+      "command": "npm exec --no -- tsc -b",
+      "exitCode": 0,
+      "durationMs": 3019
+    },
+    {
+      "name": "tests",
+      "command": "npm test",
+      "exitCode": 0,
+      "durationMs": 11079
+    },
+    {
+      "name": "coverage",
+      "command": "npm run test:coverage",
+      "exitCode": 0,
+      "durationMs": 13199
+    },
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exitCode": 0,
+      "durationMs": 3353
+    },
+    {
+      "name": "storybook-build",
+      "command": "npm run build-storybook",
+      "exitCode": 0,
+      "durationMs": 3073
+    },
+    {
+      "name": "final-lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "durationMs": 2601
+    }
+  ],
+  "finished": "2026-12-02T22:34:47.156Z"
+}

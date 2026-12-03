@@ -1,0 +1,4933 @@
+{
+  "started": "2026-12-02T21:09:42.649Z",
+  "checks": [
+    {
+      "name": "b 1280x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1280: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: End",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1280: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1280x600: axe",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1280: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: End",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1280: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1280x600: axe",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1280: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: End",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1280x800 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1280: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1280: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1280: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: End",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1280x800 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1280: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1280: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1440: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: End",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x768 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1440: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1440: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: End",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x768 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1440: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1440: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: End",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1440: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1440: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1440x900: axe",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1440: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: End",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1440: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1440: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1440x900: axe",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1920: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: End",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1920: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1920x600: axe",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1920: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: End",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1920: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1920x600: axe",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1920: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: End",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1920: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1920: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 1920x1080: axe",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1920: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: End",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1920: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1920: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1920x1080: axe",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1024: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 1024: Home",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1024: End",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 1024x768 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 1024: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 1024: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1024: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 1024: Home",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1024: End",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 1024x768 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 1024: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 1024: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 768: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 768: Home",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 768: End",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 768x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 768: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 768: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 768: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 768: Home",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 768: End",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 768x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 768: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 768: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 641: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "b 641: Home",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 641: End",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "b 641x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "b 641: reset wind",
+      "passed": true
+    },
+    {
+      "name": "b 641: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 waiting: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 waiting: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 waiting: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 waiting: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 waiting: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 641: Tab reaches wind",
+      "passed": true
+    },
+    {
+      "name": "c 641: Home",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 Home: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 Home: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 Home: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 Home: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 Home: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 641: End",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 End: full art frame and controls visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 End: can, bowl, cloud, note visible",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 End: controls clear important elements",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 End: cloud clears can, bowl and note",
+      "passed": true
+    },
+    {
+      "name": "c 641x600 End: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "c 641: reset wind",
+      "passed": true
+    },
+    {
+      "name": "c 641: normal page scrolling",
+      "passed": true
+    },
+    {
+      "name": "original 375: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "a 375: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "b 375: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "c 375: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "original 640: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "a 640: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "b 640: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "c 640: mobile byte-identical to original",
+      "passed": true
+    },
+    {
+      "name": "375 mobile geometry and styles match actual production",
+      "passed": true
+    },
+    {
+      "name": "b: meaningful animation retained",
+      "passed": true
+    },
+    {
+      "name": "b: live reduced motion",
+      "passed": true
+    },
+    {
+      "name": "c: meaningful animation retained",
+      "passed": true
+    },
+    {
+      "name": "c: live reduced motion",
+      "passed": true
+    },
+    {
+      "name": "Production and all seven original explorations unchanged",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors",
+      "passed": true
+    }
+  ],
+  "metrics": [
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 60.40625,
+        "right": 1219.59375,
+        "top": 0.390625,
+        "bottom": 552.390625,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 84.40625,
+        "right": 804.40625,
+        "top": 513.203125,
+        "bottom": 588.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 848.640625,
+        "right": 1138.4375,
+        "top": 154.9375,
+        "bottom": 302.71875,
+        "width": 289.796875,
+        "height": 147.78125
+      },
+      "note": {
+        "left": 939.09326171875,
+        "right": 1166.70361328125,
+        "top": 310.6381530761719,
+        "bottom": 432.8149719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 75.49983723958333,
+        "right": 758.4846598307291,
+        "top": 21.096354166666686,
+        "bottom": 468.6212158203125
+      },
+      "bowl": {
+        "left": 871.6865641276041,
+        "right": 969.7948811848958,
+        "top": 421.076416015625,
+        "bottom": 488.99755859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 60.40625,
+        "right": 1219.59375,
+        "top": 0.390625,
+        "bottom": 552.390625,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 84.40625,
+        "right": 804.40625,
+        "top": 513.203125,
+        "bottom": 588.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 790.6812744140625,
+        "right": 1080.4781494140625,
+        "top": 16.614242553710938,
+        "bottom": 164.39549255371094,
+        "width": 289.796875,
+        "height": 147.78125
+      },
+      "note": {
+        "left": 939.09326171875,
+        "right": 1166.70361328125,
+        "top": 310.6381530761719,
+        "bottom": 432.8149719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 75.49983723958333,
+        "right": 758.4846598307291,
+        "top": 21.096354166666686,
+        "bottom": 468.6212158203125
+      },
+      "bowl": {
+        "left": 871.6865641276041,
+        "right": 969.7948811848958,
+        "top": 421.076416015625,
+        "bottom": 488.99755859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 60.40625,
+        "right": 1219.59375,
+        "top": 0.390625,
+        "bottom": 552.390625,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 84.40625,
+        "right": 804.40625,
+        "top": 513.203125,
+        "bottom": 588.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 906.5999755859375,
+        "right": 1196.3968505859375,
+        "top": 16.614242553710938,
+        "bottom": 164.39549255371094,
+        "width": 289.796875,
+        "height": 147.78125
+      },
+      "note": {
+        "left": 939.09326171875,
+        "right": 1166.70361328125,
+        "top": 310.6381530761719,
+        "bottom": 432.8149719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 75.49983723958333,
+        "right": 758.4846598307291,
+        "top": 21.096354166666686,
+        "bottom": 468.6212158203125
+      },
+      "bowl": {
+        "left": 871.6865641276041,
+        "right": 969.7948811848958,
+        "top": 421.076416015625,
+        "bottom": 488.99755859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 1036.8125,
+        "height": 600
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 243.1875,
+        "height": 600
+      },
+      "cloud": {
+        "left": 705.03125,
+        "right": 964.234375,
+        "top": 180.390625,
+        "bottom": 312.578125,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 347.1069030761719,
+        "bottom": 469.2837219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 125.18489583333331,
+        "bottom": 525.4647216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 482.939208984375,
+        "bottom": 543.68994140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 1036.8125,
+        "height": 600
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 243.1875,
+        "height": 600
+      },
+      "cloud": {
+        "left": 653.1906127929688,
+        "right": 912.3937377929688,
+        "top": 56.663124084472656,
+        "bottom": 188.85062408447266,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 347.1069030761719,
+        "bottom": 469.2837219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 125.18489583333331,
+        "bottom": 525.4647216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 482.939208984375,
+        "bottom": 543.68994140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 1036.8125,
+        "height": 600
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 600.390625,
+        "width": 243.1875,
+        "height": 600
+      },
+      "cloud": {
+        "left": 756.8718872070312,
+        "right": 1016.0750122070312,
+        "top": 56.663124084472656,
+        "bottom": 188.85062408447266,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 347.1069030761719,
+        "bottom": 469.2837219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 125.18489583333331,
+        "bottom": 525.4647216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 482.939208984375,
+        "bottom": 543.68994140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 800,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 752.390625,
+        "width": 1280,
+        "height": 752
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 713.203125,
+        "bottom": 788.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 870.390625,
+        "right": 1190.390625,
+        "top": 210.9375,
+        "bottom": 374.125,
+        "width": 320,
+        "height": 163.1875
+      },
+      "note": {
+        "left": 993.45263671875,
+        "right": 1221.06298828125,
+        "top": 462.6381530761719,
+        "bottom": 584.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 16.666666666666668,
+        "right": 770.8333333333334,
+        "top": 165.72395833333331,
+        "bottom": 659.890625
+      },
+      "bowl": {
+        "left": 895.8333333333334,
+        "right": 1004.1666666666667,
+        "top": 607.390625,
+        "bottom": 682.390625
+      },
+      "imageScale": 0.8333333333333334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 800,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 752.390625,
+        "width": 1280,
+        "height": 752
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 713.203125,
+        "bottom": 788.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 806.390625,
+        "right": 1126.390625,
+        "top": 58.194000244140625,
+        "bottom": 221.38150024414062,
+        "width": 320,
+        "height": 163.1875
+      },
+      "note": {
+        "left": 993.45263671875,
+        "right": 1221.06298828125,
+        "top": 462.6381530761719,
+        "bottom": 584.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 16.666666666666668,
+        "right": 770.8333333333334,
+        "top": 165.72395833333331,
+        "bottom": 659.890625
+      },
+      "bowl": {
+        "left": 895.8333333333334,
+        "right": 1004.1666666666667,
+        "top": 607.390625,
+        "bottom": 682.390625
+      },
+      "imageScale": 0.8333333333333334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1280,
+      "height": 800,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 752.390625,
+        "width": 1280,
+        "height": 752
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 713.203125,
+        "bottom": 788.390625,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 934.390625,
+        "right": 1254.390625,
+        "top": 58.194000244140625,
+        "bottom": 221.38150024414062,
+        "width": 320,
+        "height": 163.1875
+      },
+      "note": {
+        "left": 993.45263671875,
+        "right": 1221.06298828125,
+        "top": 462.6381530761719,
+        "bottom": 584.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 16.666666666666668,
+        "right": 770.8333333333334,
+        "top": 165.72395833333331,
+        "bottom": 659.890625
+      },
+      "bowl": {
+        "left": 895.8333333333334,
+        "right": 1004.1666666666667,
+        "top": 607.390625,
+        "bottom": 682.390625
+      },
+      "imageScale": 0.8333333333333334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 800,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 1036.8125,
+        "height": 691.1875
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 243.1875,
+        "height": 691.1875
+      },
+      "cloud": {
+        "left": 705.03125,
+        "right": 964.234375,
+        "top": 207.734375,
+        "bottom": 339.921875,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 416.4194030761719,
+        "bottom": 538.5962524414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 216.37239583333331,
+        "bottom": 616.6522216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 574.126708984375,
+        "bottom": 634.87744140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 800,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 1036.8125,
+        "height": 691.1875
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 243.1875,
+        "height": 691.1875
+      },
+      "cloud": {
+        "left": 653.1906127929688,
+        "right": 912.3937377929688,
+        "top": 84.00687408447266,
+        "bottom": 216.19437408447266,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 416.4194030761719,
+        "bottom": 538.5962524414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 216.37239583333331,
+        "bottom": 616.6522216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 574.126708984375,
+        "bottom": 634.87744140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1280,
+      "height": 800,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1036.8125,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 1036.8125,
+        "height": 691.1875
+      },
+      "controls": {
+        "left": 1036.8125,
+        "right": 1280,
+        "top": 0.390625,
+        "bottom": 691.578125,
+        "width": 243.1875,
+        "height": 691.1875
+      },
+      "cloud": {
+        "left": 756.8718872070312,
+        "right": 1016.0750122070312,
+        "top": 84.00687408447266,
+        "bottom": 216.19437408447266,
+        "width": 259.203125,
+        "height": 132.1875
+      },
+      "note": {
+        "left": 762.43701171875,
+        "right": 990.04736328125,
+        "top": 416.4194030761719,
+        "bottom": 538.5962524414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 13.500162760416668,
+        "right": 624.3825276692709,
+        "top": 216.37239583333331,
+        "bottom": 616.6522216796875
+      },
+      "bowl": {
+        "left": 725.6337483723959,
+        "right": 813.3848063151042,
+        "top": 574.126708984375,
+        "bottom": 634.87744140625
+      },
+      "imageScale": 0.6750081380208334,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 768,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 720.359375,
+        "width": 1440,
+        "height": 720
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 681.171875,
+        "bottom": 756.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 979.1875,
+        "right": 1339.1875,
+        "top": 201.953125,
+        "bottom": 385.546875,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 438.2787780761719,
+        "bottom": 560.4556274414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 60.359375,
+        "bottom": 616.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 557.234375,
+        "bottom": 641.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 768,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 720.359375,
+        "width": 1440,
+        "height": 720
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 681.171875,
+        "bottom": 756.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 907.1875,
+        "right": 1267.1875,
+        "top": 30.109375,
+        "bottom": 213.703125,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 438.2787780761719,
+        "bottom": 560.4556274414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 60.359375,
+        "bottom": 616.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 557.234375,
+        "bottom": 641.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 768,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 720.359375,
+        "width": 1440,
+        "height": 720
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 681.171875,
+        "bottom": 756.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1051.1875,
+        "right": 1411.1875,
+        "top": 30.109375,
+        "bottom": 213.703125,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 438.2787780761719,
+        "bottom": 560.4556274414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 60.359375,
+        "bottom": 616.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 557.234375,
+        "bottom": 641.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 768,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 1166.40625,
+        "height": 768
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 273.59375,
+        "height": 768
+      },
+      "cloud": {
+        "left": 793.15625,
+        "right": 1084.75,
+        "top": 230.75,
+        "bottom": 379.453125,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 474.7631530761719,
+        "bottom": 596.9400024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 233.75651041666669,
+        "bottom": 684.0682983398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 636.2274169921875,
+        "bottom": 704.571533203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 768,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 1166.40625,
+        "height": 768
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 273.59375,
+        "height": 768
+      },
+      "cloud": {
+        "left": 734.8375244140625,
+        "right": 1026.4312744140625,
+        "top": 91.56387329101562,
+        "bottom": 240.26699829101562,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 474.7631530761719,
+        "bottom": 596.9400024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 233.75651041666669,
+        "bottom": 684.0682983398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 636.2274169921875,
+        "bottom": 704.571533203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 768,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 1166.40625,
+        "height": 768
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 768.359375,
+        "width": 273.59375,
+        "height": 768
+      },
+      "cloud": {
+        "left": 851.4749755859375,
+        "right": 1143.0687255859375,
+        "top": 91.56387329101562,
+        "bottom": 240.26699829101562,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 474.7631530761719,
+        "bottom": 596.9400024414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 233.75651041666669,
+        "bottom": 684.0682983398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 636.2274169921875,
+        "bottom": 704.571533203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 900,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 852.359375,
+        "width": 1440,
+        "height": 852
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 813.171875,
+        "bottom": 888.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 979.1875,
+        "right": 1339.1875,
+        "top": 238.90625,
+        "bottom": 422.5,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 538.6068725585938,
+        "bottom": 660.7837524414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 192.359375,
+        "bottom": 748.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 689.234375,
+        "bottom": 773.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 900,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 852.359375,
+        "width": 1440,
+        "height": 852
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 813.171875,
+        "bottom": 888.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 907.1875,
+        "right": 1267.1875,
+        "top": 67.0625,
+        "bottom": 250.65625,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 538.6068725585938,
+        "bottom": 660.7837524414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 192.359375,
+        "bottom": 748.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 689.234375,
+        "bottom": 773.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1440,
+      "height": 900,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 852.359375,
+        "width": 1440,
+        "height": 852
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 813.171875,
+        "bottom": 888.359375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1051.1875,
+        "right": 1411.1875,
+        "top": 67.0625,
+        "bottom": 250.65625,
+        "width": 360,
+        "height": 183.59375
+      },
+      "note": {
+        "left": 1145.45263671875,
+        "right": 1373.06298828125,
+        "top": 538.6068725585938,
+        "bottom": 660.7837524414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 18.75,
+        "right": 867.1875,
+        "top": 192.359375,
+        "bottom": 748.296875
+      },
+      "bowl": {
+        "left": 1007.8125,
+        "right": 1129.6875,
+        "top": 689.234375,
+        "bottom": 773.609375
+      },
+      "imageScale": 0.9375,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 900,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 1166.40625,
+        "height": 777.59375
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 273.59375,
+        "height": 777.59375
+      },
+      "cloud": {
+        "left": 793.15625,
+        "right": 1084.75,
+        "top": 233.625,
+        "bottom": 382.328125,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 482.0600280761719,
+        "bottom": 604.2368774414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 243.35026041666669,
+        "bottom": 693.6620483398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 645.8211669921875,
+        "bottom": 714.165283203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 900,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 1166.40625,
+        "height": 777.59375
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 273.59375,
+        "height": 777.59375
+      },
+      "cloud": {
+        "left": 734.8375244140625,
+        "right": 1026.4312744140625,
+        "top": 94.43887329101562,
+        "bottom": 243.14199829101562,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 482.0600280761719,
+        "bottom": 604.2368774414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 243.35026041666669,
+        "bottom": 693.6620483398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 645.8211669921875,
+        "bottom": 714.165283203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1440,
+      "height": 900,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1166.40625,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 1166.40625,
+        "height": 777.59375
+      },
+      "controls": {
+        "left": 1166.40625,
+        "right": 1440,
+        "top": 0.359375,
+        "bottom": 777.953125,
+        "width": 273.59375,
+        "height": 777.59375
+      },
+      "cloud": {
+        "left": 851.4749755859375,
+        "right": 1143.0687255859375,
+        "top": 94.43887329101562,
+        "bottom": 243.14199829101562,
+        "width": 291.59375,
+        "height": 148.703125
+      },
+      "note": {
+        "left": 885.54638671875,
+        "right": 1113.15673828125,
+        "top": 482.0600280761719,
+        "bottom": 604.2368774414062,
+        "width": 227.6103515625,
+        "height": 122.17684936523438
+      },
+      "can": {
+        "left": 15.187581380208332,
+        "right": 702.4256388346354,
+        "top": 243.35026041666669,
+        "bottom": 693.6620483398438
+      },
+      "bowl": {
+        "left": 816.3324991861979,
+        "right": 915.051778157552,
+        "top": 645.8211669921875,
+        "bottom": 714.165283203125
+      },
+      "imageScale": 0.7593790690104166,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 380.40625,
+        "right": 1539.59375,
+        "top": 0.109375,
+        "bottom": 552.109375,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 404.40625,
+        "right": 1124.40625,
+        "top": 512.921875,
+        "bottom": 588.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1168.640625,
+        "right": 1458.4375,
+        "top": 154.65625,
+        "bottom": 302.8125,
+        "width": 289.796875,
+        "height": 148.15625
+      },
+      "note": {
+        "left": 1259.09326171875,
+        "right": 1486.70361328125,
+        "top": 310.3569030761719,
+        "bottom": 432.5337219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 395.4998372395833,
+        "right": 1078.484659830729,
+        "top": 20.815104166666686,
+        "bottom": 468.3399658203125
+      },
+      "bowl": {
+        "left": 1191.686564127604,
+        "right": 1289.7948811848958,
+        "top": 420.795166015625,
+        "bottom": 488.71630859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 380.40625,
+        "right": 1539.59375,
+        "top": 0.109375,
+        "bottom": 552.109375,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 404.40625,
+        "right": 1124.40625,
+        "top": 512.921875,
+        "bottom": 588.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1110.6812744140625,
+        "right": 1400.4781494140625,
+        "top": 15.98199462890625,
+        "bottom": 164.13824462890625,
+        "width": 289.796875,
+        "height": 148.15625
+      },
+      "note": {
+        "left": 1259.09326171875,
+        "right": 1486.70361328125,
+        "top": 310.3569030761719,
+        "bottom": 432.5337219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 395.4998372395833,
+        "right": 1078.484659830729,
+        "top": 20.815104166666686,
+        "bottom": 468.3399658203125
+      },
+      "bowl": {
+        "left": 1191.686564127604,
+        "right": 1289.7948811848958,
+        "top": 420.795166015625,
+        "bottom": 488.71630859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 380.40625,
+        "right": 1539.59375,
+        "top": 0.109375,
+        "bottom": 552.109375,
+        "width": 1159.1875,
+        "height": 552
+      },
+      "controls": {
+        "left": 404.40625,
+        "right": 1124.40625,
+        "top": 512.921875,
+        "bottom": 588.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1226.5999755859375,
+        "right": 1516.3968505859375,
+        "top": 15.98199462890625,
+        "bottom": 164.13824462890625,
+        "width": 289.796875,
+        "height": 148.15625
+      },
+      "note": {
+        "left": 1259.09326171875,
+        "right": 1486.70361328125,
+        "top": 310.3569030761719,
+        "bottom": 432.5337219238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 395.4998372395833,
+        "right": 1078.484659830729,
+        "top": 20.815104166666686,
+        "bottom": 468.3399658203125
+      },
+      "bowl": {
+        "left": 1191.686564127604,
+        "right": 1289.7948811848958,
+        "top": 420.795166015625,
+        "bottom": 488.71630859375
+      },
+      "imageScale": 0.7546793619791666,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 190,
+        "right": 1450,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 1260,
+        "height": 600
+      },
+      "controls": {
+        "left": 1450,
+        "right": 1730,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 280,
+        "height": 600
+      },
+      "cloud": {
+        "left": 1046.796875,
+        "right": 1361.796875,
+        "top": 180.109375,
+        "bottom": 341.140625,
+        "width": 315,
+        "height": 161.03125
+      },
+      "note": {
+        "left": 1164.45263671875,
+        "right": 1392.06298828125,
+        "top": 346.8256530761719,
+        "bottom": 469.0024719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 206.40625,
+        "right": 948.7890625,
+        "top": 22.609375,
+        "bottom": 509.0546875
+      },
+      "bowl": {
+        "left": 1071.8359375,
+        "right": 1178.4765625,
+        "top": 457.375,
+        "bottom": 531.203125
+      },
+      "imageScale": 0.8203125,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 190,
+        "right": 1450,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 1260,
+        "height": 600
+      },
+      "controls": {
+        "left": 1450,
+        "right": 1730,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 280,
+        "height": 600
+      },
+      "cloud": {
+        "left": 983.796875,
+        "right": 1298.796875,
+        "top": 29.384124755859375,
+        "bottom": 190.41537475585938,
+        "width": 315,
+        "height": 161.03125
+      },
+      "note": {
+        "left": 1164.45263671875,
+        "right": 1392.06298828125,
+        "top": 346.8256530761719,
+        "bottom": 469.0024719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 206.40625,
+        "right": 948.7890625,
+        "top": 22.609375,
+        "bottom": 509.0546875
+      },
+      "bowl": {
+        "left": 1071.8359375,
+        "right": 1178.4765625,
+        "top": 457.375,
+        "bottom": 531.203125
+      },
+      "imageScale": 0.8203125,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 190,
+        "right": 1450,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 1260,
+        "height": 600
+      },
+      "controls": {
+        "left": 1450,
+        "right": 1730,
+        "top": 0.109375,
+        "bottom": 600.109375,
+        "width": 280,
+        "height": 600
+      },
+      "cloud": {
+        "left": 1109.796875,
+        "right": 1424.796875,
+        "top": 29.384124755859375,
+        "bottom": 190.41537475585938,
+        "width": 315,
+        "height": 161.03125
+      },
+      "note": {
+        "left": 1164.45263671875,
+        "right": 1392.06298828125,
+        "top": 346.8256530761719,
+        "bottom": 469.0024719238281,
+        "width": 227.6103515625,
+        "height": 122.17681884765625
+      },
+      "can": {
+        "left": 206.40625,
+        "right": 948.7890625,
+        "top": 22.609375,
+        "bottom": 509.0546875
+      },
+      "bowl": {
+        "left": 1071.8359375,
+        "right": 1178.4765625,
+        "top": 457.375,
+        "bottom": 531.203125
+      },
+      "imageScale": 0.8203125,
+      "viewport": {
+        "width": 1920,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 1080,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1032.109375,
+        "width": 1920,
+        "height": 1032
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 992.921875,
+        "bottom": 1068.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1305.59375,
+        "right": 1785.59375,
+        "top": 289.0625,
+        "bottom": 534.453125,
+        "width": 480,
+        "height": 245.390625
+      },
+      "note": {
+        "left": 1601.45263671875,
+        "right": 1829.06298828125,
+        "top": 675.1537475585938,
+        "bottom": 797.3306274414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 25,
+        "right": 1156.25,
+        "top": 152.109375,
+        "bottom": 893.359375
+      },
+      "bowl": {
+        "left": 1343.75,
+        "right": 1506.25,
+        "top": 814.609375,
+        "bottom": 927.109375
+      },
+      "imageScale": 1.25,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 1080,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1032.109375,
+        "width": 1920,
+        "height": 1032
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 992.921875,
+        "bottom": 1068.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1209.59375,
+        "right": 1689.59375,
+        "top": 59.37687683105469,
+        "bottom": 304.76751708984375,
+        "width": 480,
+        "height": 245.39064025878906
+      },
+      "note": {
+        "left": 1601.45263671875,
+        "right": 1829.06298828125,
+        "top": 675.1537475585938,
+        "bottom": 797.3306274414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 25,
+        "right": 1156.25,
+        "top": 152.109375,
+        "bottom": 893.359375
+      },
+      "bowl": {
+        "left": 1343.75,
+        "right": 1506.25,
+        "top": 814.609375,
+        "bottom": 927.109375
+      },
+      "imageScale": 1.25,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1920,
+      "height": 1080,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1032.109375,
+        "width": 1920,
+        "height": 1032
+      },
+      "controls": {
+        "left": 24,
+        "right": 744,
+        "top": 992.921875,
+        "bottom": 1068.109375,
+        "width": 720,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 1401.59375,
+        "right": 1881.59375,
+        "top": 59.37687683105469,
+        "bottom": 304.76751708984375,
+        "width": 480,
+        "height": 245.39064025878906
+      },
+      "note": {
+        "left": 1601.45263671875,
+        "right": 1829.06298828125,
+        "top": 675.1537475585938,
+        "bottom": 797.3306274414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 25,
+        "right": 1156.25,
+        "top": 152.109375,
+        "bottom": 893.359375
+      },
+      "bowl": {
+        "left": 1343.75,
+        "right": 1506.25,
+        "top": 814.609375,
+        "bottom": 927.109375
+      },
+      "imageScale": 1.25,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 1080,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1640,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 1640,
+        "height": 1080
+      },
+      "controls": {
+        "left": 1640,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 280,
+        "height": 1080
+      },
+      "cloud": {
+        "left": 1115.1875,
+        "right": 1525.1875,
+        "top": 324.109375,
+        "bottom": 533.71875,
+        "width": 410,
+        "height": 209.609375
+      },
+      "note": {
+        "left": 1335.45263671875,
+        "right": 1563.06298828125,
+        "top": 711.6381225585938,
+        "bottom": 833.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 21.354166666666664,
+        "right": 987.6302083333333,
+        "top": 328.44270833333337,
+        "bottom": 961.59375
+      },
+      "bowl": {
+        "left": 1147.7864583333333,
+        "right": 1286.5885416666665,
+        "top": 894.328125,
+        "bottom": 990.421875
+      },
+      "imageScale": 1.0677083333333333,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 1080,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1640,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 1640,
+        "height": 1080
+      },
+      "controls": {
+        "left": 1640,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 280,
+        "height": 1080
+      },
+      "cloud": {
+        "left": 1033.1875,
+        "right": 1443.1875,
+        "top": 127.91499328613281,
+        "bottom": 337.52435302734375,
+        "width": 410,
+        "height": 209.60935974121094
+      },
+      "note": {
+        "left": 1335.45263671875,
+        "right": 1563.06298828125,
+        "top": 711.6381225585938,
+        "bottom": 833.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 21.354166666666664,
+        "right": 987.6302083333333,
+        "top": 328.44270833333337,
+        "bottom": 961.59375
+      },
+      "bowl": {
+        "left": 1147.7864583333333,
+        "right": 1286.5885416666665,
+        "top": 894.328125,
+        "bottom": 990.421875
+      },
+      "imageScale": 1.0677083333333333,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1920,
+      "height": 1080,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1640,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 1640,
+        "height": 1080
+      },
+      "controls": {
+        "left": 1640,
+        "right": 1920,
+        "top": 0.109375,
+        "bottom": 1080.109375,
+        "width": 280,
+        "height": 1080
+      },
+      "cloud": {
+        "left": 1197.1875,
+        "right": 1607.1875,
+        "top": 127.91499328613281,
+        "bottom": 337.52435302734375,
+        "width": 410,
+        "height": 209.60935974121094
+      },
+      "note": {
+        "left": 1335.45263671875,
+        "right": 1563.06298828125,
+        "top": 711.6381225585938,
+        "bottom": 833.8150024414062,
+        "width": 227.6103515625,
+        "height": 122.1768798828125
+      },
+      "can": {
+        "left": 21.354166666666664,
+        "right": 987.6302083333333,
+        "top": 328.44270833333337,
+        "bottom": 961.59375
+      },
+      "bowl": {
+        "left": 1147.7864583333333,
+        "right": 1286.5885416666665,
+        "top": 894.328125,
+        "bottom": 990.421875
+      },
+      "imageScale": 1.0677083333333333,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1024,
+      "height": 768,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 655.859375,
+        "width": 1024,
+        "height": 656
+      },
+      "controls": {
+        "left": 16,
+        "right": 1008,
+        "top": 655.859375,
+        "bottom": 731.046875,
+        "width": 992,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 696.3125,
+        "right": 952.3125,
+        "top": 183.53125,
+        "bottom": 314.078125,
+        "width": 256,
+        "height": 130.546875
+      },
+      "note": {
+        "left": 793.8296508789062,
+        "right": 976.8734741210938,
+        "top": 410.70758056640625,
+        "bottom": 508.79241943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 13.333333333333332,
+        "right": 616.6666666666666,
+        "top": 186.52604166666669,
+        "bottom": 581.859375
+      },
+      "bowl": {
+        "left": 716.6666666666666,
+        "right": 803.3333333333333,
+        "top": 539.859375,
+        "bottom": 599.859375
+      },
+      "imageScale": 0.6666666666666666,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1024,
+      "height": 768,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 655.859375,
+        "width": 1024,
+        "height": 656
+      },
+      "controls": {
+        "left": 16,
+        "right": 1008,
+        "top": 655.859375,
+        "bottom": 731.046875,
+        "width": 992,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 645.1124877929688,
+        "right": 901.1124877929688,
+        "top": 61.339378356933594,
+        "bottom": 191.8862533569336,
+        "width": 256,
+        "height": 130.546875
+      },
+      "note": {
+        "left": 793.8296508789062,
+        "right": 976.8734741210938,
+        "top": 410.70758056640625,
+        "bottom": 508.79241943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 13.333333333333332,
+        "right": 616.6666666666666,
+        "top": 186.52604166666669,
+        "bottom": 581.859375
+      },
+      "bowl": {
+        "left": 716.6666666666666,
+        "right": 803.3333333333333,
+        "top": 539.859375,
+        "bottom": 599.859375
+      },
+      "imageScale": 0.6666666666666666,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 1024,
+      "height": 768,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 655.859375,
+        "width": 1024,
+        "height": 656
+      },
+      "controls": {
+        "left": 16,
+        "right": 1008,
+        "top": 655.859375,
+        "bottom": 731.046875,
+        "width": 992,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 747.5125122070312,
+        "right": 1003.5125122070312,
+        "top": 61.339378356933594,
+        "bottom": 191.8862533569336,
+        "width": 256,
+        "height": 130.546875
+      },
+      "note": {
+        "left": 793.8296508789062,
+        "right": 976.8734741210938,
+        "top": 410.70758056640625,
+        "bottom": 508.79241943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 13.333333333333332,
+        "right": 616.6666666666666,
+        "top": 186.52604166666669,
+        "bottom": 581.859375
+      },
+      "bowl": {
+        "left": 716.6666666666666,
+        "right": 803.3333333333333,
+        "top": 539.859375,
+        "bottom": 599.859375
+      },
+      "imageScale": 0.6666666666666666,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1024,
+      "height": 768,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 824,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 824,
+        "height": 549.328125
+      },
+      "controls": {
+        "left": 824,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 200,
+        "height": 549.328125
+      },
+      "cloud": {
+        "left": 560.3125,
+        "right": 766.3125,
+        "top": 164.65625,
+        "bottom": 269.703125,
+        "width": 206,
+        "height": 105.046875
+      },
+      "note": {
+        "left": 603.8296508789062,
+        "right": 786.8734741210938,
+        "top": 329.64508056640625,
+        "bottom": 427.72991943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 10.729166666666668,
+        "right": 496.22395833333337,
+        "top": 171.52083333333331,
+        "bottom": 489.640625
+      },
+      "bowl": {
+        "left": 576.6927083333334,
+        "right": 646.4322916666667,
+        "top": 455.84375,
+        "bottom": 504.125
+      },
+      "imageScale": 0.5364583333333334,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1024,
+      "height": 768,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 824,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 824,
+        "height": 549.328125
+      },
+      "controls": {
+        "left": 824,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 200,
+        "height": 549.328125
+      },
+      "cloud": {
+        "left": 519.1124877929688,
+        "right": 725.1124877929688,
+        "top": 66.3323745727539,
+        "bottom": 171.37924194335938,
+        "width": 206,
+        "height": 105.04686737060547
+      },
+      "note": {
+        "left": 603.8296508789062,
+        "right": 786.8734741210938,
+        "top": 329.64508056640625,
+        "bottom": 427.72991943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 10.729166666666668,
+        "right": 496.22395833333337,
+        "top": 171.52083333333331,
+        "bottom": 489.640625
+      },
+      "bowl": {
+        "left": 576.6927083333334,
+        "right": 646.4322916666667,
+        "top": 455.84375,
+        "bottom": 504.125
+      },
+      "imageScale": 0.5364583333333334,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 1024,
+      "height": 768,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 824,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 824,
+        "height": 549.328125
+      },
+      "controls": {
+        "left": 824,
+        "right": 1024,
+        "top": -0.140625,
+        "bottom": 549.1875,
+        "width": 200,
+        "height": 549.328125
+      },
+      "cloud": {
+        "left": 601.5125122070312,
+        "right": 807.5125122070312,
+        "top": 66.3323745727539,
+        "bottom": 171.37924194335938,
+        "width": 206,
+        "height": 105.04686737060547
+      },
+      "note": {
+        "left": 603.8296508789062,
+        "right": 786.8734741210938,
+        "top": 329.64508056640625,
+        "bottom": 427.72991943359375,
+        "width": 183.0438232421875,
+        "height": 98.0848388671875
+      },
+      "can": {
+        "left": 10.729166666666668,
+        "right": 496.22395833333337,
+        "top": 171.52083333333331,
+        "bottom": 489.640625
+      },
+      "bowl": {
+        "left": 576.6927083333334,
+        "right": 646.4322916666667,
+        "top": 455.84375,
+        "bottom": 504.125
+      },
+      "imageScale": 0.5364583333333334,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 768,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 488.296875,
+        "width": 768,
+        "height": 488
+      },
+      "controls": {
+        "left": 16,
+        "right": 752,
+        "top": 488.296875,
+        "bottom": 563.484375,
+        "width": 736,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 522.234375,
+        "right": 714.234375,
+        "top": 136.921875,
+        "bottom": 234.828125,
+        "width": 192,
+        "height": 97.90625
+      },
+      "note": {
+        "left": 595.3927612304688,
+        "right": 732.6384887695312,
+        "top": 305.6744384765625,
+        "bottom": 378.9661865234375,
+        "width": 137.2457275390625,
+        "height": 73.291748046875
+      },
+      "can": {
+        "left": 10,
+        "right": 462.5,
+        "top": 136.296875,
+        "bottom": 432.796875
+      },
+      "bowl": {
+        "left": 537.5,
+        "right": 602.5,
+        "top": 401.296875,
+        "bottom": 446.296875
+      },
+      "imageScale": 0.5,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 768,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 488.296875,
+        "width": 768,
+        "height": 488
+      },
+      "controls": {
+        "left": 16,
+        "right": 752,
+        "top": 488.296875,
+        "bottom": 563.484375,
+        "width": 736,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 483.8343811035156,
+        "right": 675.8343505859375,
+        "top": 45.28163146972656,
+        "bottom": 143.18788146972656,
+        "width": 191.99996948242188,
+        "height": 97.90625
+      },
+      "note": {
+        "left": 595.3927612304688,
+        "right": 732.6384887695312,
+        "top": 305.6744384765625,
+        "bottom": 378.9661865234375,
+        "width": 137.2457275390625,
+        "height": 73.291748046875
+      },
+      "can": {
+        "left": 10,
+        "right": 462.5,
+        "top": 136.296875,
+        "bottom": 432.796875
+      },
+      "bowl": {
+        "left": 537.5,
+        "right": 602.5,
+        "top": 401.296875,
+        "bottom": 446.296875
+      },
+      "imageScale": 0.5,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 768,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 488.296875,
+        "width": 768,
+        "height": 488
+      },
+      "controls": {
+        "left": 16,
+        "right": 752,
+        "top": 488.296875,
+        "bottom": 563.484375,
+        "width": 736,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 560.6343383789062,
+        "right": 752.6343383789062,
+        "top": 45.28163146972656,
+        "bottom": 143.18788146972656,
+        "width": 192,
+        "height": 97.90625
+      },
+      "note": {
+        "left": 595.3927612304688,
+        "right": 732.6384887695312,
+        "top": 305.6744384765625,
+        "bottom": 378.9661865234375,
+        "width": 137.2457275390625,
+        "height": 73.291748046875
+      },
+      "can": {
+        "left": 10,
+        "right": 462.5,
+        "top": 136.296875,
+        "bottom": 432.796875
+      },
+      "bowl": {
+        "left": 537.5,
+        "right": 602.5,
+        "top": 401.296875,
+        "bottom": 446.296875
+      },
+      "imageScale": 0.5,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 768,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 568,
+        "top": 10.96875,
+        "bottom": 389.625,
+        "width": 568,
+        "height": 378.65625
+      },
+      "controls": {
+        "left": 568,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 400.296875,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 386.234375,
+        "right": 528.234375,
+        "top": 124.5625,
+        "bottom": 196.96875,
+        "width": 142,
+        "height": 72.40625
+      },
+      "note": {
+        "left": 405.39276123046875,
+        "right": 542.6384887695312,
+        "top": 233.23692321777344,
+        "bottom": 306.5286865234375,
+        "width": 137.2457275390625,
+        "height": 73.29176330566406
+      },
+      "can": {
+        "left": 7.395833333333334,
+        "right": 342.0572916666667,
+        "top": 129.29166666666666,
+        "bottom": 348.578125
+      },
+      "bowl": {
+        "left": 397.5260416666667,
+        "right": 445.59895833333337,
+        "top": 325.28125,
+        "bottom": 358.5625
+      },
+      "imageScale": 0.3697916666666667,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 768,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 568,
+        "top": 10.96875,
+        "bottom": 389.625,
+        "width": 568,
+        "height": 378.65625
+      },
+      "controls": {
+        "left": 568,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 400.296875,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 357.8343811035156,
+        "right": 499.8343811035156,
+        "top": 56.790252685546875,
+        "bottom": 129.19650268554688,
+        "width": 142,
+        "height": 72.40625
+      },
+      "note": {
+        "left": 405.39276123046875,
+        "right": 542.6384887695312,
+        "top": 233.23692321777344,
+        "bottom": 306.5286865234375,
+        "width": 137.2457275390625,
+        "height": 73.29176330566406
+      },
+      "can": {
+        "left": 7.395833333333334,
+        "right": 342.0572916666667,
+        "top": 129.29166666666666,
+        "bottom": 348.578125
+      },
+      "bowl": {
+        "left": 397.5260416666667,
+        "right": 445.59895833333337,
+        "top": 325.28125,
+        "bottom": 358.5625
+      },
+      "imageScale": 0.3697916666666667,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 768,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 568,
+        "top": 10.96875,
+        "bottom": 389.625,
+        "width": 568,
+        "height": 378.65625
+      },
+      "controls": {
+        "left": 568,
+        "right": 768,
+        "top": 0.296875,
+        "bottom": 400.296875,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 414.6343688964844,
+        "right": 556.6343994140625,
+        "top": 56.790252685546875,
+        "bottom": 129.19650268554688,
+        "width": 142.00003051757812,
+        "height": 72.40625
+      },
+      "note": {
+        "left": 405.39276123046875,
+        "right": 542.6384887695312,
+        "top": 233.23692321777344,
+        "bottom": 306.5286865234375,
+        "width": 137.2457275390625,
+        "height": 73.29176330566406
+      },
+      "can": {
+        "left": 7.395833333333334,
+        "right": 342.0572916666667,
+        "top": 129.29166666666666,
+        "bottom": 348.578125
+      },
+      "bowl": {
+        "left": 397.5260416666667,
+        "right": 445.59895833333337,
+        "top": 325.28125,
+        "bottom": 358.5625
+      },
+      "imageScale": 0.3697916666666667,
+      "viewport": {
+        "width": 768,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 641,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 427.0625,
+        "width": 641,
+        "height": 427.328125
+      },
+      "controls": {
+        "left": 16,
+        "right": 625,
+        "top": 427.0625,
+        "bottom": 515.4375,
+        "width": 609,
+        "height": 88.375
+      },
+      "cloud": {
+        "left": 435.875,
+        "right": 596.125,
+        "top": 119.375,
+        "bottom": 201.09375,
+        "width": 160.25,
+        "height": 81.71875
+      },
+      "note": {
+        "left": 481.7969970703125,
+        "right": 611.8280029296875,
+        "top": 262.3655090332031,
+        "bottom": 331.8844909667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 8.346354166666666,
+        "right": 386.0188802083333,
+        "top": 133.27083333333334,
+        "bottom": 380.740234375
+      },
+      "bowl": {
+        "left": 448.6165364583333,
+        "right": 502.86783854166663,
+        "top": 354.44921875,
+        "bottom": 392.0078125
+      },
+      "imageScale": 0.4173177083333333,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 641,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 427.0625,
+        "width": 641,
+        "height": 427.328125
+      },
+      "controls": {
+        "left": 16,
+        "right": 625,
+        "top": 427.0625,
+        "bottom": 502.25,
+        "width": 609,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 403.82501220703125,
+        "right": 564.0750122070312,
+        "top": 42.886253356933594,
+        "bottom": 124.6050033569336,
+        "width": 160.25,
+        "height": 81.71875
+      },
+      "note": {
+        "left": 481.7969970703125,
+        "right": 611.8280029296875,
+        "top": 262.3655090332031,
+        "bottom": 331.8844909667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 8.346354166666666,
+        "right": 386.0188802083333,
+        "top": 133.27083333333334,
+        "bottom": 380.740234375
+      },
+      "bowl": {
+        "left": 448.6165364583333,
+        "right": 502.86783854166663,
+        "top": 354.44921875,
+        "bottom": 392.0078125
+      },
+      "imageScale": 0.4173177083333333,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "b",
+      "width": 641,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 427.0625,
+        "width": 641,
+        "height": 427.328125
+      },
+      "controls": {
+        "left": 16,
+        "right": 625,
+        "top": 427.0625,
+        "bottom": 502.25,
+        "width": 609,
+        "height": 75.1875
+      },
+      "cloud": {
+        "left": 467.92498779296875,
+        "right": 628.1749877929688,
+        "top": 42.886253356933594,
+        "bottom": 124.6050033569336,
+        "width": 160.25,
+        "height": 81.71875
+      },
+      "note": {
+        "left": 481.7969970703125,
+        "right": 611.8280029296875,
+        "top": 262.3655090332031,
+        "bottom": 331.8844909667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 8.346354166666666,
+        "right": 386.0188802083333,
+        "top": 133.27083333333334,
+        "bottom": 380.740234375
+      },
+      "bowl": {
+        "left": 448.6165364583333,
+        "right": 502.86783854166663,
+        "top": 354.44921875,
+        "bottom": 392.0078125
+      },
+      "imageScale": 0.4173177083333333,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 641,
+      "height": 600,
+      "state": "waiting",
+      "stage": {
+        "left": 0,
+        "right": 441,
+        "top": 52.734375,
+        "bottom": 346.734375,
+        "width": 441,
+        "height": 294
+      },
+      "controls": {
+        "left": 441,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 399.734375,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 299.875,
+        "right": 410.125,
+        "top": 140.921875,
+        "bottom": 197.140625,
+        "width": 110.25,
+        "height": 56.21875
+      },
+      "note": {
+        "left": 291.7969970703125,
+        "right": 421.8280029296875,
+        "top": 214.03738403320312,
+        "bottom": 283.5563659667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 5.7421875,
+        "right": 265.576171875,
+        "top": 144.609375,
+        "bottom": 314.865234375
+      },
+      "bowl": {
+        "left": 308.642578125,
+        "right": 345.966796875,
+        "top": 296.77734375,
+        "bottom": 322.6171875
+      },
+      "imageScale": 0.287109375,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 641,
+      "height": 600,
+      "state": "Home",
+      "stage": {
+        "left": 0,
+        "right": 441,
+        "top": 52.734375,
+        "bottom": 346.734375,
+        "width": 441,
+        "height": 294
+      },
+      "controls": {
+        "left": 441,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 399.734375,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 277.82501220703125,
+        "right": 388.07501220703125,
+        "top": 88.30113220214844,
+        "bottom": 144.51988220214844,
+        "width": 110.25,
+        "height": 56.21875
+      },
+      "note": {
+        "left": 291.7969970703125,
+        "right": 421.8280029296875,
+        "top": 214.03738403320312,
+        "bottom": 283.5563659667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 5.7421875,
+        "right": 265.576171875,
+        "top": 144.609375,
+        "bottom": 314.865234375
+      },
+      "bowl": {
+        "left": 308.642578125,
+        "right": 345.966796875,
+        "top": 296.77734375,
+        "bottom": 322.6171875
+      },
+      "imageScale": 0.287109375,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    },
+    {
+      "variant": "c",
+      "width": 641,
+      "height": 600,
+      "state": "End",
+      "stage": {
+        "left": 0,
+        "right": 441,
+        "top": 52.734375,
+        "bottom": 346.734375,
+        "width": 441,
+        "height": 294
+      },
+      "controls": {
+        "left": 441,
+        "right": 641,
+        "top": -0.265625,
+        "bottom": 399.734375,
+        "width": 200,
+        "height": 400
+      },
+      "cloud": {
+        "left": 321.92498779296875,
+        "right": 432.17498779296875,
+        "top": 88.30113220214844,
+        "bottom": 144.51988220214844,
+        "width": 110.25,
+        "height": 56.21875
+      },
+      "note": {
+        "left": 291.7969970703125,
+        "right": 421.8280029296875,
+        "top": 214.03738403320312,
+        "bottom": 283.5563659667969,
+        "width": 130.031005859375,
+        "height": 69.51898193359375
+      },
+      "can": {
+        "left": 5.7421875,
+        "right": 265.576171875,
+        "top": 144.609375,
+        "bottom": 314.865234375
+      },
+      "bowl": {
+        "left": 308.642578125,
+        "right": 345.966796875,
+        "top": 296.77734375,
+        "bottom": 322.6171875
+      },
+      "imageScale": 0.287109375,
+      "viewport": {
+        "width": 641,
+        "height": 600
+      },
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "violations": [],
+  "mobile": [
+    {
+      "variant": "original",
+      "width": 375,
+      "hash": "9746464b2e8157d6c6df4438a40552413c8e2b9a3546aca4218a1e8b4b96e055",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "a",
+      "width": 375,
+      "hash": "9746464b2e8157d6c6df4438a40552413c8e2b9a3546aca4218a1e8b4b96e055",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "b",
+      "width": 375,
+      "hash": "9746464b2e8157d6c6df4438a40552413c8e2b9a3546aca4218a1e8b4b96e055",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "c",
+      "width": 375,
+      "hash": "9746464b2e8157d6c6df4438a40552413c8e2b9a3546aca4218a1e8b4b96e055",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "original",
+      "width": 640,
+      "hash": "261aa7e837e99cee9b7ab71f5ef9afcf69ff02551f828356f39eb203b2ea4186",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "a",
+      "width": 640,
+      "hash": "261aa7e837e99cee9b7ab71f5ef9afcf69ff02551f828356f39eb203b2ea4186",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "b",
+      "width": 640,
+      "hash": "261aa7e837e99cee9b7ab71f5ef9afcf69ff02551f828356f39eb203b2ea4186",
+      "matchesOriginal": true
+    },
+    {
+      "variant": "c",
+      "width": 640,
+      "hash": "261aa7e837e99cee9b7ab71f5ef9afcf69ff02551f828356f39eb203b2ea4186",
+      "matchesOriginal": true
+    }
+  ],
+  "crossPageMobilePixelHashMatch": false,
+  "crossPagePixelNote": "Different review/production shells can place the component on a different fractional raster origin. Compare relative geometry/computed styles separately; do not claim cross-page byte identity.",
+  "productionMobileStyles": [
+    {
+      "selector": ".weather-heading",
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 304.125,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "45px 22.5px 25px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-heading h2",
+      "x": 22.5,
+      "y": 90,
+      "width": 330,
+      "height": 141.234375,
+      "font": "600 51.75px / 47.0925px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "30px 0px 20px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-stage",
+      "x": 0,
+      "y": 304.125,
+      "width": 375,
+      "height": 250,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-cloud",
+      "x": 183.75,
+      "y": 381.625,
+      "width": 93.75,
+      "height": 47.8125,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-note",
+      "x": 240.78048706054688,
+      "y": 435.71710205078125,
+      "width": 121.92340087890625,
+      "height": 65.3157958984375,
+      "font": "15px / 16.5px \"Bradley Hand\", \"Comic Sans MS\", cursive",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-controls",
+      "x": 0,
+      "y": 554.125,
+      "width": 375,
+      "height": 264.796875,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgb(233, 214, 233)",
+      "padding": "25px 22.5px",
+      "border": "",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-release",
+      "x": 22.5,
+      "y": 580.125,
+      "width": 160,
+      "height": 45.546875,
+      "font": "13px / 17.55px Arial, Helvetica, sans-serif",
+      "color": "rgb(245, 240, 206)",
+      "background": "rgb(57, 34, 71)",
+      "padding": "14px 30px",
+      "border": "0px solid rgb(245, 240, 206)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-status",
+      "x": 22.5,
+      "y": 643.671875,
+      "width": 330,
+      "height": 23.25,
+      "font": "15px / 23.25px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "18px 0px 0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".wind-control",
+      "x": 22.5,
+      "y": 691.921875,
+      "width": 330,
+      "height": 102,
+      "font": "12px \"Courier New\", monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".wind-control input",
+      "x": 22.5,
+      "y": 717.921875,
+      "width": 330,
+      "height": 44,
+      "font": "12px \"Courier New\", monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-instructions",
+      "x": 0,
+      "y": 818.921875,
+      "width": 375,
+      "height": 156.984375,
+      "font": "11px / 18.15px \"Courier New\", Courier, monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgb(233, 214, 233)",
+      "padding": "0px 22.5px 30px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    }
+  ],
+  "previewMobileStyles": [
+    {
+      "selector": ".weather-heading",
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 304.125,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "45px 22.5px 25px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-heading h2",
+      "x": 22.5,
+      "y": 90,
+      "width": 330,
+      "height": 141.234375,
+      "font": "600 51.75px / 47.0925px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "30px 0px 20px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-stage",
+      "x": 0,
+      "y": 304.125,
+      "width": 375,
+      "height": 250,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-cloud",
+      "x": 183.75,
+      "y": 381.625,
+      "width": 93.75,
+      "height": 47.8125,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-note",
+      "x": 240.78048706054688,
+      "y": 435.71710205078125,
+      "width": 121.92340087890625,
+      "height": 65.3157958984375,
+      "font": "15px / 16.5px \"Bradley Hand\", \"Comic Sans MS\", cursive",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-controls",
+      "x": 0,
+      "y": 554.125,
+      "width": 375,
+      "height": 264.796875,
+      "font": "16px / 24px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgb(233, 214, 233)",
+      "padding": "25px 22.5px",
+      "border": "",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-release",
+      "x": 22.5,
+      "y": 580.125,
+      "width": 160,
+      "height": 45.546875,
+      "font": "13px / 17.55px Arial, Helvetica, sans-serif",
+      "color": "rgb(245, 240, 206)",
+      "background": "rgb(57, 34, 71)",
+      "padding": "14px 30px",
+      "border": "0px solid rgb(245, 240, 206)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-status",
+      "x": 22.5,
+      "y": 643.671875,
+      "width": 330,
+      "height": 23.25,
+      "font": "15px / 23.25px Arial, Helvetica, sans-serif",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "18px 0px 0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".wind-control",
+      "x": 22.5,
+      "y": 691.921875,
+      "width": 330,
+      "height": 102,
+      "font": "12px \"Courier New\", monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".wind-control input",
+      "x": 22.5,
+      "y": 717.921875,
+      "width": 330,
+      "height": 44,
+      "font": "12px \"Courier New\", monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    },
+    {
+      "selector": ".weather-instructions",
+      "x": 0,
+      "y": 818.921875,
+      "width": 375,
+      "height": 156.984375,
+      "font": "11px / 18.15px \"Courier New\", Courier, monospace",
+      "color": "rgb(57, 34, 71)",
+      "background": "rgb(233, 214, 233)",
+      "padding": "0px 22.5px 30px",
+      "border": "0px solid rgb(57, 34, 71)",
+      "margin": "0px",
+      "boxSizing": "border-box"
+    }
+  ],
+  "changedProtectedFiles": [],
+  "finished": "2026-12-02T21:09:59.541Z",
+  "passed": 383,
+  "failed": 0
+}

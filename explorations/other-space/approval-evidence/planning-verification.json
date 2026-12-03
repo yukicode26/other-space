@@ -1,0 +1,20 @@
+{
+  "verified_utc": "2026-12-02T04:00:59.394509+00:00",
+  "scope": "Planning records only",
+  "baseline_existing_files": 187,
+  "preserved_existing_files": 185,
+  "allowed_document_changes": [
+    "explorations/other-space/PROGRESS.md",
+    "explorations/other-space/README.md"
+  ],
+  "original_tracked_files_preserved": 83,
+  "all_seven_prototype_source_assets_captures_preserved": true,
+  "selection_json_and_evidence_references": "passed",
+  "plan_stage_and_approval_consistency": "passed",
+  "runtime_tests_and_builds": "not rerun; no production or prototype code changed",
+  "dependency_audit": "not rerun; inherited findings retained for pre-install review",
+  "native_storybook_docs": "Checkbox docs-show succeeded; unchanged Button/Container/Section documentation reused",
+  "production_implementation": "not started",
+  "packages": "not installed",
+  "commit_push_deploy": "not performed"
+}

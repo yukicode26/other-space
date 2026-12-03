@@ -1,0 +1,33 @@
+{
+  "comparisonStatus": 200,
+  "screenshots": 36,
+  "allImagesLoaded": true,
+  "previews": [
+    {
+      "variant": "index",
+      "status": 200,
+      "heading": "Keep the weather\nin sight."
+    },
+    {
+      "variant": "original",
+      "status": 200,
+      "heading": "Borrowed\nWeather."
+    },
+    {
+      "variant": "a",
+      "status": 200,
+      "heading": "Borrowed\nWeather."
+    },
+    {
+      "variant": "b",
+      "status": 200,
+      "heading": "Borrowed\nWeather."
+    },
+    {
+      "variant": "c",
+      "status": 200,
+      "heading": "Borrowed\nWeather."
+    }
+  ],
+  "comparisonAxeViolations": []
+}

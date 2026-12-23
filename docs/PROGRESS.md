@@ -1,5 +1,15 @@
 # OTHER SPACE — final progress
 
+## Production deployment — 23 December 2026
+
+**Live at https://other-space.yukicode26.workers.dev, deployed by the user.** [Production record](final/PRODUCTION-DEPLOYMENT.md). It supersedes the preparation status below. **Next: user confirms the Cloudflare dashboard settings and decides whether to address any limitation; no product change is pending.**
+
+- Verified on production: all published files byte-identical to the approved build; site 804/0, floating controls 8725/0, mobile artwork comparisons 18/0, homepage against prototype D 427/0, Firefox 49/0, WebKit 47/2; 0 axe violations in Chromium suites; no page or CSP errors; security headers present; no prototypes, masters or Storybook served. CI passed on the deployed content (`f9b458c`).
+- The two WebKit failures are one behaviour: Escape does not close the telephone after opening it by mouse. One visual capture differed mid-animation and matched once settled.
+- Confirmed limitations: that WebKit behaviour, no HTTP-to-HTTPS redirect, HTTP 200 for unknown addresses, revalidated asset caching, two moderate development audit findings, and superseded commits possibly retained by GitHub.
+- Not tested or confirmed: real devices, Safari itself, screen readers, native zoom, other systems' fonts, field performance, Cloudflare dashboard settings and rollback.
+- Documentation only in this update. No components, application code, design or dependencies changed; human correction rounds: 0.
+
 ## Cloudflare Workers preparation — 23 December 2026
 
 Prepared and approved for commit and push; not deployed. [Deployment settings](DEPLOYMENT.md). **Next: user connects Cloudflare, then runs the post-deployment checks.**

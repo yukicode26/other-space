@@ -1,5 +1,16 @@
 # OTHER SPACE — final progress
 
+## Cloudflare Workers preparation — 23 December 2026
+
+Prepared and approved for commit and push; not deployed. [Deployment settings](DEPLOYMENT.md). **Next: user connects Cloudflare, then runs the post-deployment checks.**
+
+- Added `wrangler.jsonc`, `public/_headers`, `public/.assetsignore` and the deployment guide. No components were added or changed; the design was not touched. All 223 freeze-manifest files match, and the rebuilt `dist` is byte-identical to the approved build apart from the two new control files.
+- Fresh local runs (2026-12-23T01:35:43Z to 2026-12-23T01:40:12Z, checks only): lint (repeated after builds), TypeScript, 113 tests, coverage (unchanged percentages), application and Storybook builds all exit 0. Browser: site 802/0, floating controls 8725/0 (without the 18 optional `--review` image comparisons), security-header check 49/0; 0 axe violations. No failed product checks. Browser suites ran in a scratch copy to preserve recorded evidence.
+- Remote CI passed on the original gallery commit, whose contents are identical to the rewritten `4818206`, superseding the older "not executed" notes below.
+- Audit: production 0; full audit still 2 moderate development entries (glob, minimatch). The 9 December review date has passed. npm now reports a fix through `npm audit fix`; not applied, as dependency changes need approval.
+- Pattern scan of files and history found no secrets or private paths. Commit metadata contained a personal email address, so with user approval both existing commits were rewritten to the GitHub noreply address (now `4b6f8a8` and `4818206`). Contents, messages, names and dates are identical; GitHub's signature on the initial commit was lost. This checkout now uses the noreply address. User instruction: no Co-Authored-By trailers.
+- Unverified: real Cloudflare hosting, Wrangler's own configuration validation (Wrangler is not installed), and the homepage/prototype comparison script, which was not rerun. Final visual acceptance and creative direction are unchanged; human correction rounds this session: 0.
+
 ## Completed and frozen
 
 **The user approved the final visual design, functionality and interactions and confirmed all human acceptance criteria are satisfied.** D — BEAUTIFULLY STRANGE is the final creative direction. B — Floating Controls is the approved Borrowed Weather layout. Design freeze is effective; no further creative correction round is pending.

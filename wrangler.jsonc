@@ -1,0 +1,12 @@
+{
+  // Static assets only: no Worker script, bindings, variables or secrets.
+  "name": "other-space",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Unapproved versions must not get their own public URL.
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
